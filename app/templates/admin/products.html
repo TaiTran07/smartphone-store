@@ -1,0 +1,23 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<div class="flex items-center justify-between">
+  <h1 class="text-3xl font-black">Quản lý sản phẩm</h1>
+  <a href="{{ url_for('admin.product_create') }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Thêm sản phẩm</a>
+</div>
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-white shadow-soft">
+  <table class="min-w-full text-sm">
+    <thead class="bg-slate-50"><tr><th class="px-5 py-4 text-left">Sản phẩm</th><th class="px-5 py-4 text-left">Hãng</th><th class="px-5 py-4 text-left">Giá</th><th class="px-5 py-4 text-left">Kho</th><th class="px-5 py-4">Thao tác</th></tr></thead>
+    <tbody>
+      {% for item in items %}
+      <tr class="border-t">
+        <td class="px-5 py-4">{{ item.name }}</td>
+        <td class="px-5 py-4">{{ item.brand.name }}</td>
+        <td class="px-5 py-4">{{ (item.sale_price or item.base_price)|currency }}</td>
+        <td class="px-5 py-4">{{ item.stock_status }}</td>
+        <td class="px-5 py-4 text-center"><a class="text-indigo-600" href="{{ url_for('admin.product_edit', item_id=item.id) }}">Sửa</a> • <a class="text-rose-600" href="{{ url_for('admin.product_delete', item_id=item.id) }}">Xoá</a></td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

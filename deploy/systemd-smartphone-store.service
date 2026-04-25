@@ -1,0 +1,14 @@
+[Unit]
+Description=Gunicorn for SmartTech Store Flask app
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/smartphone_store
+EnvironmentFile=/var/www/smartphone_store/.env
+ExecStart=/var/www/smartphone_store/venv/bin/gunicorn -c deploy/gunicorn.conf.py run:app
+Restart=always
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block title %} - Liên hệ{% endblock %}
+{% block content %}
+<section class="container-px py-16">
+  <div class="grid gap-8 lg:grid-cols-[.9fr_1.1fr]">
+    <div class="rounded-[2rem] bg-slate-950 p-8 text-white shadow-soft">
+      <h1 class="text-4xl font-black">Liên hệ tư vấn</h1>
+      <p class="mt-4 text-slate-300">Để lại nhu cầu, ngân sách và dòng máy bạn quan tâm. Đội ngũ tư vấn sẽ gọi lại nhanh chóng.</p>
+      <div class="mt-8 space-y-4 text-sm">
+        <p>Hotline: {{ site_settings.hotline }}</p>
+        <p>Zalo: {{ site_settings.zalo_url }}</p>
+        <p>Messenger: {{ site_settings.messenger_url }}</p>
+      </div>
+    </div>
+    <form method="post" class="rounded-[2rem] bg-white p-8 shadow-soft">
+      {{ form.hidden_tag() }}
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="md:col-span-2"><label class="mb-2 block text-sm font-semibold">Họ và tên</label>{{ form.full_name(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div><label class="mb-2 block text-sm font-semibold">Số điện thoại</label>{{ form.phone(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div><label class="mb-2 block text-sm font-semibold">Email</label>{{ form.email(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div class="md:col-span-2"><label class="mb-2 block text-sm font-semibold">Nội dung</label>{{ form.message(class="w-full rounded-xl border border-slate-300 px-4 py-3 h-40") }}</div>
+      </div>
+      <button class="mt-6 rounded-xl bg-slate-950 px-5 py-4 font-semibold text-white">Gửi yêu cầu</button>
+    </form>
+  </div>
+</section>
+{% endblock %}

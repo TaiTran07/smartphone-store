@@ -1,0 +1,14 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-3xl font-black">Khách hàng</h1>
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-white shadow-soft">
+  <table class="min-w-full text-sm">
+    <thead class="bg-slate-50"><tr><th class="px-5 py-4 text-left">Họ tên</th><th class="px-5 py-4 text-left">Email</th><th class="px-5 py-4 text-left">SĐT</th><th class="px-5 py-4 text-left">Ngày tạo</th></tr></thead>
+    <tbody>
+    {% for item in items %}
+      <tr class="border-t"><td class="px-5 py-4">{{ item.full_name }}</td><td class="px-5 py-4">{{ item.email }}</td><td class="px-5 py-4">{{ item.phone }}</td><td class="px-5 py-4">{{ item.created_at.strftime('%d/%m/%Y') }}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

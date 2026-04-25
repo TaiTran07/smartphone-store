@@ -1,0 +1,47 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-3xl font-black text-slate-900">Cấu hình homepage & thanh toán</h1>
+
+<form method="post" class="mt-6 grid gap-5 rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft md:grid-cols-2">
+  {% for key,label in [
+    ('site_name','Tên website'),
+    ('hero_title','Hero title'),
+    ('hero_subtitle','Hero subtitle'),
+    ('section_featured_title','Tiêu đề section nổi bật'),
+    ('section_news_title','Tiêu đề section tin tức'),
+    ('hotline','Hotline'),
+    ('zalo_url','Zalo URL'),
+    ('messenger_url','Messenger URL'),
+    ('shop_address','Địa chỉ shop'),
+    ('shop_map_url','Google Maps URL'),
+    ('shop_map_embed_url','Google Maps Embed URL'),
+    ('bank_name','Tên ngân hàng'),
+    ('bank_branch','Chi nhánh'),
+    ('bank_account_number','Số tài khoản'),
+    ('bank_account_name','Chủ tài khoản'),
+    ('bank_transfer_prefix','Tiền tố nội dung CK')
+  ] %}
+  <div class="{% if key in ['site_name','hero_title','hero_subtitle','shop_address','shop_map_url','shop_map_embed_url'] %}md:col-span-2{% endif %}">
+    <label class="mb-2 block text-sm font-semibold text-slate-700">{{ label }}</label>
+
+    {% if key in ['hero_subtitle', 'shop_address', 'shop_map_url', 'shop_map_embed_url'] %}
+      <textarea name="{{ key }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500 {% if key in ['hero_subtitle','shop_address'] %}h-24{% else %}h-28{% endif %}">{{ items.get(key,'') }}</textarea>
+    {% else %}
+      <input name="{{ key }}" value="{{ items.get(key,'') }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+    {% endif %}
+
+    {% if key == 'shop_map_url' %}
+      <p class="mt-2 text-xs text-slate-500">Dán link Google Maps để khách bấm mở chỉ đường.</p>
+    {% endif %}
+
+    {% if key == 'shop_map_embed_url' %}
+      <p class="mt-2 text-xs text-slate-500">Có thể dán link nhúng hoặc bỏ trống. Nếu bỏ trống, hệ thống sẽ tự tạo bản đồ nhúng từ địa chỉ shop.</p>
+    {% endif %}
+  </div>
+  {% endfor %}
+
+  <div class="md:col-span-2">
+    <button class="rounded-xl bg-slate-900 px-5 py-3 font-semibold text-white">Lưu cấu hình</button>
+  </div>
+</form>
+{% endblock %}

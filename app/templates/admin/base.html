@@ -1,0 +1,38 @@
+{% extends 'base.html' %}
+{% block content %}
+<section class="container-px py-10">
+  <div class="mb-8 rounded-[2rem] border border-slate-200 bg-white/80 p-4 shadow-soft backdrop-blur">
+    <div class="flex flex-wrap items-center gap-3">
+      <a href="{{ url_for('admin.dashboard') }}" class="admin-chip {% if request.endpoint == 'admin.dashboard' %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Dashboard
+      </a>
+      <a href="{{ url_for('admin.products') }}" class="admin-chip {% if request.endpoint and request.endpoint.startswith('admin.product') %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Sản phẩm
+      </a>
+      <a href="{{ url_for('admin.brands') }}" class="admin-chip {% if request.endpoint and request.endpoint.startswith('admin.brand') %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Hãng
+      </a>
+      <a href="{{ url_for('admin.news') }}" class="admin-chip {% if request.endpoint and request.endpoint.startswith('admin.news') %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Tin tức
+      </a>
+      <a href="{{ url_for('admin.orders') }}" class="admin-chip {% if request.endpoint and request.endpoint.startswith('admin.order') %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Đơn hàng
+      </a>
+      <a href="{{ url_for('admin.customers') }}" class="admin-chip {% if request.endpoint == 'admin.customers' %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Khách hàng
+      </a>
+      <a href="{{ url_for('admin.banners') }}" class="admin-chip {% if request.endpoint and request.endpoint.startswith('admin.banner') %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Banner
+      </a>
+      <a href="{{ url_for('admin.contacts') }}" class="admin-chip {% if request.endpoint == 'admin.contacts' %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Liên hệ
+      </a>
+      <a href="{{ url_for('admin.settings') }}" class="admin-chip {% if request.endpoint == 'admin.settings' %}admin-chip-active{% endif %} rounded-full px-4 py-2 text-sm font-semibold">
+        Homepage
+      </a>
+    </div>
+  </div>
+
+  {% block admin_content %}{% endblock %}
+</section>
+{% endblock %}

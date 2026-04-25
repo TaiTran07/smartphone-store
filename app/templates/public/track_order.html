@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% block title %} - Theo dõi đơn hàng{% endblock %}
+{% block content %}
+<section class="container-px py-16">
+  <div class="mx-auto max-w-4xl rounded-[2rem] bg-white p-8 shadow-soft">
+    <h1 class="text-3xl font-black">Theo dõi đơn hàng</h1>
+    <form method="get" class="mt-6 flex gap-3">
+      <input type="text" name="order_code" value="{{ request.args.get('order_code','') }}" placeholder="Nhập mã đơn ORD000001" class="flex-1 rounded-xl border border-slate-300 px-4 py-3">
+      <button class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Tra cứu</button>
+    </form>
+    {% if order %}
+    <div class="mt-8 grid gap-6 md:grid-cols-2">
+      <div class="rounded-2xl bg-slate-50 p-5">
+        <p class="text-sm text-slate-500">Mã đơn</p>
+        <p class="mt-2 text-2xl font-black">{{ order.order_code }}</p>
+      </div>
+      <div class="rounded-2xl bg-slate-50 p-5">
+        <p class="text-sm text-slate-500">Trạng thái đơn</p>
+        <p class="mt-2 text-2xl font-black">{{ order.status|order_status_text }}</p>
+      </div>
+      <div class="rounded-2xl bg-slate-50 p-5"><p class="text-sm text-slate-500">Khách hàng</p><p class="mt-2 font-semibold">{{ order.customer_name }} • {{ order.phone }}</p></div>
+      <div class="rounded-2xl bg-slate-50 p-5"><p class="text-sm text-slate-500">Tổng tiền</p><p class="mt-2 font-semibold">{{ order.total_amount|currency }}</p></div>
+      <div class="rounded-2xl bg-slate-50 p-5"><p class="text-sm text-slate-500">Phương thức thanh toán</p><p class="mt-2 font-semibold">{{ order.payment_method|payment_method_text }}</p></div>
+      <div class="rounded-2xl bg-slate-50 p-5"><p class="text-sm text-slate-500">Trạng thái thanh toán</p><p class="mt-2 font-semibold">{{ order.payment_status|payment_status_text }}</p></div>
+    </div>
+    <div class="mt-6 flex flex-wrap gap-4">
+      {% if order.payment_method != 'cod' %}
+      <a href="{{ url_for('main.payment_order', order_code=order.order_code) }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Mở trang thanh toán</a>
+      {% endif %}
+    </div>
+    <div class="mt-8 rounded-2xl bg-slate-50 p-5">
+      <h2 class="text-xl font-bold">Sản phẩm trong đơn</h2>
+      <div class="mt-4 space-y-3">
+        {% for item in order.items %}
+        <div class="flex justify-between border-b pb-3"><span>{{ item.product_name }} ({{ item.variant_text }}) x {{ item.quantity }}</span><span>{{ item.line_total|currency }}</span></div>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

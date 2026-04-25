@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+{% block title %} - Tin công nghệ{% endblock %}
+{% block content %}
+<section class="container-px py-10">
+  <h1 class="text-4xl font-black">Tin tức công nghệ</h1>
+  <div class="mt-8 grid gap-6 lg:grid-cols-3">
+    {% for post in posts %}
+    <a href="{{ url_for('main.news_detail', slug=post.slug) }}" class="rounded-[1.75rem] bg-white p-4 shadow-soft ring-1 ring-slate-200 transition hover:-translate-y-1">
+      <img src="{{ post.cover_image }}" alt="{{ post.title }}" class="h-60 w-full rounded-[1.25rem] object-cover">
+      <h2 class="mt-4 text-xl font-bold">{{ post.title }}</h2>
+      <p class="mt-2 text-sm text-slate-500">{{ post.excerpt }}</p>
+    </a>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

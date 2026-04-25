@@ -1,0 +1,32 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-3xl font-black">Quản lý đơn hàng</h1>
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-white shadow-soft">
+  <table class="min-w-full text-sm">
+    <thead class="bg-slate-50">
+      <tr>
+        <th class="px-5 py-4 text-left">Mã đơn</th>
+        <th class="px-5 py-4 text-left">Khách hàng</th>
+        <th class="px-5 py-4 text-left">Tổng</th>
+        <th class="px-5 py-4 text-left">Trạng thái đơn</th>
+        <th class="px-5 py-4 text-left">Thanh toán</th>
+        <th class="px-5 py-4 text-left">Phương thức</th>
+        <th class="px-5 py-4 text-center">Thao tác</th>
+      </tr>
+    </thead>
+    <tbody>
+    {% for item in items %}
+      <tr class="border-t">
+        <td class="px-5 py-4">{{ item.order_code }}</td>
+        <td class="px-5 py-4">{{ item.customer_name }}</td>
+        <td class="px-5 py-4">{{ item.total_amount|currency }}</td>
+        <td class="px-5 py-4">{{ item.status|order_status_text }}</td>
+        <td class="px-5 py-4">{{ item.payment_status|payment_status_text }}</td>
+        <td class="px-5 py-4">{{ item.payment_method|payment_method_text }}</td>
+        <td class="px-5 py-4 text-center"><a class="text-indigo-600" href="{{ url_for('admin.order_edit', item_id=item.id) }}">Cập nhật</a></td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

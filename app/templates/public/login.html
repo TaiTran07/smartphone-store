@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %} - Đăng nhập{% endblock %}
+{% block content %}
+<section class="container-px py-16">
+  <div class="mx-auto max-w-xl rounded-[2rem] bg-white p-8 shadow-soft">
+    <h1 class="text-3xl font-black">Đăng nhập</h1>
+    <p class="mt-2 text-slate-500">Đăng nhập để mua hàng, theo dõi đơn và lưu thông tin thuận tiện hơn.</p>
+    <form method="post" class="mt-8 space-y-5">
+      {{ form.hidden_tag() }}
+      <div><label class="mb-2 block text-sm font-semibold">Email</label>{{ form.email(class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-indigo-500") }}</div>
+      <div><label class="mb-2 block text-sm font-semibold">Mật khẩu</label>{{ form.password(class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-indigo-500") }}</div>
+      <button class="w-full rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Đăng nhập</button>
+    </form>
+    <p class="mt-6 text-sm text-slate-500">Chưa có tài khoản? <a href="{{ url_for('auth.register') }}" class="font-semibold text-indigo-600">Đăng ký ngay</a></p>
+  </div>
+</section>
+{% endblock %}

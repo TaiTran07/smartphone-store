@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+{% block title %} - Thanh toán{% endblock %}
+{% block content %}
+<section class="container-px py-10">
+  <h1 class="text-4xl font-black">Thanh toán</h1>
+  <div class="mt-8 grid gap-8 lg:grid-cols-[1.1fr_.9fr]">
+    <form method="post" class="rounded-[2rem] bg-white p-8 shadow-soft">
+      {{ form.hidden_tag() }}
+      <div class="grid gap-5 md:grid-cols-2">
+        <div class="md:col-span-2"><label class="mb-2 block text-sm font-semibold">Họ và tên</label>{{ form.customer_name(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div><label class="mb-2 block text-sm font-semibold">Email</label>{{ form.email(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div><label class="mb-2 block text-sm font-semibold">Số điện thoại</label>{{ form.phone(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+        <div class="md:col-span-2"><label class="mb-2 block text-sm font-semibold">Địa chỉ nhận hàng</label>{{ form.address(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+
+        <div class="md:col-span-2">
+          <label class="mb-2 block text-sm font-semibold">Hình thức thanh toán</label>
+          {{ form.payment_method(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}
+          <div class="mt-3 grid gap-3 md:grid-cols-2">
+            <div class="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
+              <p class="font-semibold text-slate-800">COD</p>
+              <p class="mt-1">Thanh toán khi nhận hàng.</p>
+            </div>
+            <div class="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
+              <p class="font-semibold text-slate-800">Online demo</p>
+              <p class="mt-1">MoMo, ZaloPay và chuyển khoản ngân hàng đều có luồng demo + mã quét.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="md:col-span-2"><label class="mb-2 block text-sm font-semibold">Ghi chú</label>{{ form.note(class="h-28 w-full rounded-xl border border-slate-300 px-4 py-3") }}</div>
+      </div>
+      <button class="mt-6 rounded-xl bg-slate-950 px-5 py-4 font-semibold text-white">Xác nhận đặt hàng</button>
+    </form>
+    <div class="h-fit rounded-[2rem] bg-white p-8 shadow-soft">
+      <h2 class="text-2xl font-black">Đơn hàng của bạn</h2>
+      <div class="mt-5 space-y-4">
+        {% for item in items %}
+        <div class="flex items-center justify-between gap-4 border-b pb-4">
+          <div>
+            <p class="font-semibold">{{ item.product_name }}</p>
+            <p class="text-sm text-slate-500">{{ item.variant_text }} • SL {{ item.quantity }}</p>
+          </div>
+          <p class="font-bold">{{ item.line_total|currency }}</p>
+        </div>
+        {% endfor %}
+      </div>
+      <div class="mt-5 flex justify-between text-xl font-black"><span>Tổng cộng</span><span>{{ subtotal|currency }}</span></div>
+    </div>
+  </div>
+</section>
+{% endblock %}

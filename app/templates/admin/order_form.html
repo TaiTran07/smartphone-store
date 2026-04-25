@@ -1,0 +1,27 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-3xl font-black">Cập nhật đơn hàng {{ item.order_code }}</h1>
+<form method="post" class="mt-6 space-y-5 rounded-[2rem] bg-white p-8 shadow-soft">
+  <div>
+    <label class="mb-2 block text-sm font-semibold">Trạng thái đơn hàng</label>
+    <select name="status" class="w-full rounded-xl border border-slate-300 px-4 py-3">
+      {% for status in ['pending','confirmed','shipping','completed','cancelled'] %}
+      <option value="{{ status }}" {% if item.status == status %}selected{% endif %}>{{ status|order_status_text }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div>
+    <label class="mb-2 block text-sm font-semibold">Trạng thái thanh toán</label>
+    <select name="payment_status" class="w-full rounded-xl border border-slate-300 px-4 py-3">
+      {% for payment_status in ['cod','unpaid','pending_review','paid','failed'] %}
+      <option value="{{ payment_status }}" {% if item.payment_status == payment_status %}selected{% endif %}>{{ payment_status|payment_status_text }}</option>
+      {% endfor %}
+    </select>
+  </div>
+  <div class="rounded-2xl bg-slate-50 p-4 text-sm text-slate-600">
+    <p><strong>Phương thức:</strong> {{ item.payment_method|payment_method_text }}</p>
+    <p class="mt-2"><strong>Mã tham chiếu:</strong> {{ item.payment_reference or 'Chưa có' }}</p>
+  </div>
+  <button class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Lưu</button>
+</form>
+{% endblock %}

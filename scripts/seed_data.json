@@ -1,0 +1,7088 @@
+{
+  "brands": [
+    {
+      "id": 1,
+      "name": "Apple",
+      "slug": "apple",
+      "description": "iPhone chính hãng, hiệu năng mạnh, hệ sinh thái cao cấp.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=APP"
+    },
+    {
+      "id": 2,
+      "name": "Samsung",
+      "slug": "samsung",
+      "description": "Dải sản phẩm Android cao cấp, bền bỉ và nhiều công nghệ mới.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=SAM"
+    },
+    {
+      "id": 3,
+      "name": "Xiaomi",
+      "slug": "xiaomi",
+      "description": "Giá tốt, cấu hình cao, pin lớn.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=XIA"
+    },
+    {
+      "id": 4,
+      "name": "OPPO",
+      "slug": "oppo",
+      "description": "Thiết kế thời trang, camera đẹp, sạc nhanh.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=OPP"
+    },
+    {
+      "id": 5,
+      "name": "vivo",
+      "slug": "vivo",
+      "description": "Màn hình đẹp, camera chân dung và trải nghiệm mượt.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=VIV"
+    },
+    {
+      "id": 6,
+      "name": "realme",
+      "slug": "realme",
+      "description": "Tập trung hiệu năng và giá thành cạnh tranh.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=REA"
+    },
+    {
+      "id": 7,
+      "name": "HONOR",
+      "slug": "honor",
+      "description": "Thiết kế hiện đại, pin tốt và tối ưu AI.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=HON"
+    },
+    {
+      "id": 8,
+      "name": "Google",
+      "slug": "google",
+      "description": "Điện thoại Android thuần, camera tính toán xuất sắc.",
+      "logo_url": "https://placehold.co/120x120/0f172a/ffffff?text=GOO"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "brand_id": 1,
+      "name": "iPhone 15",
+      "slug": "iphone15",
+      "short_description": "iPhone 15 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 15 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+15",
+      "base_price": 10990000,
+      "sale_price": null,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Exynos 1480",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4350mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 2,
+      "brand_id": 1,
+      "name": "iPhone 15 Plus",
+      "slug": "iphone15plus",
+      "short_description": "iPhone 15 Plus chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 15 Plus là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+15+Plus",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "A16 Bionic",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5000mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "low_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 3,
+      "brand_id": 1,
+      "name": "iPhone 15 Pro",
+      "slug": "iphone15pro",
+      "short_description": "iPhone 15 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 15 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+15+Pro",
+      "base_price": 10990000,
+      "sale_price": 9490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "8GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "4350mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 4,
+      "brand_id": 1,
+      "name": "iPhone 15 Pro Max",
+      "slug": "iphone15promax",
+      "short_description": "iPhone 15 Pro Max chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 15 Pro Max là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+15+Pro+Max",
+      "base_price": 14990000,
+      "sale_price": 13990000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "8GB",
+      "storage": "128GB",
+      "front_camera": "16MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4700mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 5,
+      "brand_id": 1,
+      "name": "iPhone 14",
+      "slug": "iphone14",
+      "short_description": "iPhone 14 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 14 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+14",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "A16 Bionic",
+      "ram": "8GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4350mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 6,
+      "brand_id": 1,
+      "name": "iPhone 14 Plus",
+      "slug": "iphone14plus",
+      "short_description": "iPhone 14 Plus chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 14 Plus là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+14+Plus",
+      "base_price": 14990000,
+      "sale_price": 13490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "A16 Bionic",
+      "ram": "12GB",
+      "storage": "512GB",
+      "front_camera": "12MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5000mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 7,
+      "brand_id": 1,
+      "name": "iPhone 14 Pro",
+      "slug": "iphone14pro",
+      "short_description": "iPhone 14 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 14 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+14+Pro",
+      "base_price": 8990000,
+      "sale_price": null,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Tensor G4",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "12MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "5500mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 8,
+      "brand_id": 1,
+      "name": "iPhone 13",
+      "slug": "iphone13",
+      "short_description": "iPhone 13 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "iPhone 13 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=iPhone+13",
+      "base_price": 21990000,
+      "sale_price": null,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "Exynos 1480",
+      "ram": "12GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4700mAh",
+      "os": "iOS 18",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 9,
+      "brand_id": 2,
+      "name": "Galaxy S24",
+      "slug": "galaxys24",
+      "short_description": "Galaxy S24 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy S24 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+S24",
+      "base_price": 21990000,
+      "sale_price": 20490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "A16 Bionic",
+      "ram": "8GB",
+      "storage": "128GB",
+      "front_camera": "12MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "out_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 10,
+      "brand_id": 2,
+      "name": "Galaxy S24+",
+      "slug": "galaxys24plus",
+      "short_description": "Galaxy S24+ chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy S24+ là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+S24+",
+      "base_price": 17990000,
+      "sale_price": 16490000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Exynos 1480",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "5000mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "low_stock",
+      "is_featured": 1,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 11,
+      "brand_id": 2,
+      "name": "Galaxy S24 Ultra",
+      "slug": "galaxys24ultra",
+      "short_description": "Galaxy S24 Ultra chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy S24 Ultra là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+S24+Ultra",
+      "base_price": 14990000,
+      "sale_price": null,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "A17 Pro",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "12MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 12,
+      "brand_id": 2,
+      "name": "Galaxy Z Flip5",
+      "slug": "galaxyzflip5",
+      "short_description": "Galaxy Z Flip5 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy Z Flip5 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+Z+Flip5",
+      "base_price": 29990000,
+      "sale_price": 28490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "8GB",
+      "storage": "128GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 1,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 13,
+      "brand_id": 2,
+      "name": "Galaxy Z Fold5",
+      "slug": "galaxyzfold5",
+      "short_description": "Galaxy Z Fold5 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy Z Fold5 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+Z+Fold5",
+      "base_price": 14990000,
+      "sale_price": 14490000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 14,
+      "brand_id": 2,
+      "name": "Galaxy A55",
+      "slug": "galaxya55",
+      "short_description": "Galaxy A55 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy A55 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+A55",
+      "base_price": 25990000,
+      "sale_price": 24490000,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "A16 Bionic",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "16MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 15,
+      "brand_id": 2,
+      "name": "Galaxy A35",
+      "slug": "galaxya35",
+      "short_description": "Galaxy A35 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy A35 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+A35",
+      "base_price": 34990000,
+      "sale_price": null,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4700mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 16,
+      "brand_id": 3,
+      "name": "Xiaomi 14",
+      "slug": "xiaomi14",
+      "short_description": "Xiaomi 14 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Xiaomi 14 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Xiaomi+14",
+      "base_price": 10990000,
+      "sale_price": 10490000,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5000mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 17,
+      "brand_id": 3,
+      "name": "Xiaomi 14 Ultra",
+      "slug": "xiaomi14ultra",
+      "short_description": "Xiaomi 14 Ultra chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Xiaomi 14 Ultra là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Xiaomi+14+Ultra",
+      "base_price": 17990000,
+      "sale_price": 16490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Tensor G4",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "12MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "4700mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 18,
+      "brand_id": 3,
+      "name": "Redmi Note 13 Pro",
+      "slug": "redminote13pro",
+      "short_description": "Redmi Note 13 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Redmi Note 13 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Redmi+Note+13+Pro",
+      "base_price": 29990000,
+      "sale_price": 28990000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "4700mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 19,
+      "brand_id": 3,
+      "name": "Redmi Note 13",
+      "slug": "redminote13",
+      "short_description": "Redmi Note 13 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Redmi Note 13 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Redmi+Note+13",
+      "base_price": 21990000,
+      "sale_price": 21490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 20,
+      "brand_id": 3,
+      "name": "POCO X6 Pro",
+      "slug": "pocox6pro",
+      "short_description": "POCO X6 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "POCO X6 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=POCO+X6+Pro",
+      "base_price": 17990000,
+      "sale_price": 17490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Tensor G4",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 21,
+      "brand_id": 3,
+      "name": "POCO F6",
+      "slug": "pocof6",
+      "short_description": "POCO F6 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "POCO F6 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=POCO+F6",
+      "base_price": 17990000,
+      "sale_price": 16990000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Exynos 1480",
+      "ram": "8GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 22,
+      "brand_id": 4,
+      "name": "OPPO Find X7",
+      "slug": "oppofindx7",
+      "short_description": "OPPO Find X7 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO Find X7 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+Find+X7",
+      "base_price": 21990000,
+      "sale_price": 20490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "A16 Bionic",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 23,
+      "brand_id": 4,
+      "name": "OPPO Reno11",
+      "slug": "opporeno11",
+      "short_description": "OPPO Reno11 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO Reno11 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+Reno11",
+      "base_price": 14990000,
+      "sale_price": 14490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "12MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5000mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 24,
+      "brand_id": 4,
+      "name": "OPPO Reno11 F",
+      "slug": "opporeno11f",
+      "short_description": "OPPO Reno11 F chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO Reno11 F là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+Reno11+F",
+      "base_price": 17990000,
+      "sale_price": null,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "Dimensity 9300",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 25,
+      "brand_id": 4,
+      "name": "OPPO A79",
+      "slug": "oppoa79",
+      "short_description": "OPPO A79 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO A79 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+A79",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "Tensor G4",
+      "ram": "12GB",
+      "storage": "256GB",
+      "front_camera": "16MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5000mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 26,
+      "brand_id": 4,
+      "name": "OPPO Find N3 Flip",
+      "slug": "oppofindn3flip",
+      "short_description": "OPPO Find N3 Flip chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO Find N3 Flip là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+Find+N3+Flip",
+      "base_price": 12990000,
+      "sale_price": 12490000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Tensor G4",
+      "ram": "12GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "out_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 27,
+      "brand_id": 5,
+      "name": "vivo V30",
+      "slug": "vivov30",
+      "short_description": "vivo V30 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "vivo V30 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=vivo+V30",
+      "base_price": 21990000,
+      "sale_price": 20490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Dimensity 9300",
+      "ram": "12GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 28,
+      "brand_id": 5,
+      "name": "vivo V29",
+      "slug": "vivov29",
+      "short_description": "vivo V29 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "vivo V29 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=vivo+V29",
+      "base_price": 14990000,
+      "sale_price": 14490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Tensor G4",
+      "ram": "8GB",
+      "storage": "128GB",
+      "front_camera": "12MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 29,
+      "brand_id": 5,
+      "name": "vivo X100",
+      "slug": "vivox100",
+      "short_description": "vivo X100 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "vivo X100 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=vivo+X100",
+      "base_price": 8990000,
+      "sale_price": null,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Dimensity 9300",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "12MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4700mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 30,
+      "brand_id": 5,
+      "name": "vivo Y100",
+      "slug": "vivoy100",
+      "short_description": "vivo Y100 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "vivo Y100 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=vivo+Y100",
+      "base_price": 34990000,
+      "sale_price": 33490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "5000mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 31,
+      "brand_id": 6,
+      "name": "realme 12 Pro+",
+      "slug": "realme12pro",
+      "short_description": "realme 12 Pro+ chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "realme 12 Pro+ là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=realme+12+Pro+",
+      "base_price": 14990000,
+      "sale_price": 13990000,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "A16 Bionic",
+      "ram": "12GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 32,
+      "brand_id": 6,
+      "name": "realme GT 6",
+      "slug": "realmegt6",
+      "short_description": "realme GT 6 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "realme GT 6 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=realme+GT+6",
+      "base_price": 29990000,
+      "sale_price": 28490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 7 Gen 3",
+      "ram": "8GB",
+      "storage": "128GB",
+      "front_camera": "32MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 33,
+      "brand_id": 6,
+      "name": "realme C67",
+      "slug": "realmec67",
+      "short_description": "realme C67 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "realme C67 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=realme+C67",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "A17 Pro",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "16MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 34,
+      "brand_id": 6,
+      "name": "realme 11 Pro",
+      "slug": "realme11pro",
+      "short_description": "realme 11 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "realme 11 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=realme+11+Pro",
+      "base_price": 8990000,
+      "sale_price": null,
+      "screen": "6.55 inch AMOLED",
+      "chip": "A16 Bionic",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 35,
+      "brand_id": 7,
+      "name": "HONOR 200",
+      "slug": "honor200",
+      "short_description": "HONOR 200 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "HONOR 200 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=HONOR+200",
+      "base_price": 25990000,
+      "sale_price": 24990000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "A17 Pro",
+      "ram": "8GB",
+      "storage": "256GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 36,
+      "brand_id": 7,
+      "name": "HONOR X9b",
+      "slug": "honorx9b",
+      "short_description": "HONOR X9b chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "HONOR X9b là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=HONOR+X9b",
+      "base_price": 12990000,
+      "sale_price": 11490000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "128GB",
+      "front_camera": "32MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "5000mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 37,
+      "brand_id": 7,
+      "name": "HONOR Magic6 Pro",
+      "slug": "honormagic6pro",
+      "short_description": "HONOR Magic6 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "HONOR Magic6 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=HONOR+Magic6+Pro",
+      "base_price": 17990000,
+      "sale_price": 16490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Exynos 1480",
+      "ram": "12GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 38,
+      "brand_id": 7,
+      "name": "HONOR 90",
+      "slug": "honor90",
+      "short_description": "HONOR 90 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "HONOR 90 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=HONOR+90",
+      "base_price": 21990000,
+      "sale_price": null,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 7 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 39,
+      "brand_id": 8,
+      "name": "Pixel 9",
+      "slug": "pixel9",
+      "short_description": "Pixel 9 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel 9 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+9",
+      "base_price": 17990000,
+      "sale_price": 16490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "256GB",
+      "front_camera": "16MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "4350mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 40,
+      "brand_id": 8,
+      "name": "Pixel 9 Pro",
+      "slug": "pixel9pro",
+      "short_description": "Pixel 9 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel 9 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+9+Pro",
+      "base_price": 21990000,
+      "sale_price": 21490000,
+      "screen": "6.8 inch LTPO OLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "16MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5000mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 41,
+      "brand_id": 8,
+      "name": "Pixel 8",
+      "slug": "pixel8",
+      "short_description": "Pixel 8 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel 8 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+8",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Dimensity 9300",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "12MP",
+      "rear_camera": "48MP + 12MP",
+      "battery": "5000mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 42,
+      "brand_id": 8,
+      "name": "Pixel 8 Pro",
+      "slug": "pixel8pro",
+      "short_description": "Pixel 8 Pro chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel 8 Pro là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+8+Pro",
+      "base_price": 21990000,
+      "sale_price": 20490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4700mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 43,
+      "brand_id": 8,
+      "name": "Pixel 7a",
+      "slug": "pixel7a",
+      "short_description": "Pixel 7a chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel 7a là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+7a",
+      "base_price": 12990000,
+      "sale_price": 12490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Snapdragon 7 Gen 3",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5000mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 44,
+      "brand_id": 2,
+      "name": "Galaxy M55",
+      "slug": "galaxym55",
+      "short_description": "Galaxy M55 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Galaxy M55 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Galaxy+M55",
+      "base_price": 34990000,
+      "sale_price": 34490000,
+      "screen": "6.78 inch AMOLED 144Hz",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "32MP",
+      "rear_camera": "50MP + 12MP + 10MP",
+      "battery": "5500mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "out_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 45,
+      "brand_id": 3,
+      "name": "Redmi 13",
+      "slug": "redmi13",
+      "short_description": "Redmi 13 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Redmi 13 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Redmi+13",
+      "base_price": 8990000,
+      "sale_price": 7990000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Dimensity 9300",
+      "ram": "12GB",
+      "storage": "128GB",
+      "front_camera": "12MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "low_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 1,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 46,
+      "brand_id": 4,
+      "name": "OPPO A98",
+      "slug": "oppoa98",
+      "short_description": "OPPO A98 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "OPPO A98 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=OPPO+A98",
+      "base_price": 25990000,
+      "sale_price": 25490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "16GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "50MP + 50MP",
+      "battery": "5000mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 47,
+      "brand_id": 5,
+      "name": "vivo Y36",
+      "slug": "vivoy36",
+      "short_description": "vivo Y36 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "vivo Y36 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=vivo+Y36",
+      "base_price": 12990000,
+      "sale_price": 12490000,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "Dimensity 9300",
+      "ram": "8GB",
+      "storage": "512GB",
+      "front_camera": "16MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 48,
+      "brand_id": 6,
+      "name": "realme Narzo 70",
+      "slug": "realmenarzo70",
+      "short_description": "realme Narzo 70 chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "realme Narzo 70 là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=realme+Narzo+70",
+      "base_price": 10990000,
+      "sale_price": 10490000,
+      "screen": "6.7 inch AMOLED 120Hz",
+      "chip": "Dimensity 9300",
+      "ram": "12GB",
+      "storage": "512GB",
+      "front_camera": "12MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "4700mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 1,
+      "is_new_launch": 1,
+      "supports_installment": 1
+    },
+    {
+      "id": 49,
+      "brand_id": 7,
+      "name": "HONOR X8b",
+      "slug": "honorx8b",
+      "short_description": "HONOR X8b chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "HONOR X8b là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=HONOR+X8b",
+      "base_price": 17990000,
+      "sale_price": 16490000,
+      "screen": "6.55 inch AMOLED",
+      "chip": "Snapdragon 8 Gen 3",
+      "ram": "8GB",
+      "storage": "256GB",
+      "front_camera": "32MP",
+      "rear_camera": "108MP + 8MP + 2MP",
+      "battery": "5500mAh",
+      "os": "Android 14",
+      "connectivity": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 0,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    },
+    {
+      "id": 50,
+      "brand_id": 8,
+      "name": "Pixel Fold",
+      "slug": "pixelfold",
+      "short_description": "Pixel Fold chính hãng, thiết kế sang trọng, hiệu năng mạnh và camera ấn tượng.",
+      "description": "Pixel Fold là mẫu điện thoại phù hợp cho người dùng yêu thích trải nghiệm premium, tối ưu hiệu năng, chụp ảnh đẹp và kết nối 5G ổn định. Máy được hoàn thiện tinh tế, giao diện hiện đại, phù hợp cả công việc lẫn giải trí.",
+      "main_image": "https://placehold.co/800x800/111827/ffffff?text=Pixel+Fold",
+      "base_price": 10990000,
+      "sale_price": 10490000,
+      "screen": "6.1 inch OLED 120Hz",
+      "chip": "Snapdragon 7 Gen 3",
+      "ram": "16GB",
+      "storage": "512GB",
+      "front_camera": "32MP",
+      "rear_camera": "200MP + 50MP + 12MP",
+      "battery": "4350mAh",
+      "os": "Android 15",
+      "connectivity": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "stock_status": "in_stock",
+      "is_featured": 0,
+      "is_flash_sale": 1,
+      "is_best_seller": 0,
+      "is_new_launch": 0,
+      "supports_installment": 1
+    }
+  ],
+  "images": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+15-01",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+15-02",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+15-03",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "product_id": 2,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=iPhone+15+Plus-01",
+      "sort_order": 1
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+15+Plus-02",
+      "sort_order": 2
+    },
+    {
+      "id": 6,
+      "product_id": 2,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+15+Plus-03",
+      "sort_order": 3
+    },
+    {
+      "id": 7,
+      "product_id": 3,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+15+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 8,
+      "product_id": 3,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+15+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 9,
+      "product_id": 3,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+15+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 10,
+      "product_id": 4,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+15+Pro+Max-01",
+      "sort_order": 1
+    },
+    {
+      "id": 11,
+      "product_id": 4,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=iPhone+15+Pro+Max-02",
+      "sort_order": 2
+    },
+    {
+      "id": 12,
+      "product_id": 4,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+15+Pro+Max-03",
+      "sort_order": 3
+    },
+    {
+      "id": 13,
+      "product_id": 5,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+14-01",
+      "sort_order": 1
+    },
+    {
+      "id": 14,
+      "product_id": 5,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+14-02",
+      "sort_order": 2
+    },
+    {
+      "id": 15,
+      "product_id": 5,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+14-03",
+      "sort_order": 3
+    },
+    {
+      "id": 16,
+      "product_id": 6,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+14+Plus-01",
+      "sort_order": 1
+    },
+    {
+      "id": 17,
+      "product_id": 6,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+14+Plus-02",
+      "sort_order": 2
+    },
+    {
+      "id": 18,
+      "product_id": 6,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+14+Plus-03",
+      "sort_order": 3
+    },
+    {
+      "id": 19,
+      "product_id": 7,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=iPhone+14+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 20,
+      "product_id": 7,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+14+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 21,
+      "product_id": 7,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+14+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 22,
+      "product_id": 8,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=iPhone+13-01",
+      "sort_order": 1
+    },
+    {
+      "id": 23,
+      "product_id": 8,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=iPhone+13-02",
+      "sort_order": 2
+    },
+    {
+      "id": 24,
+      "product_id": 8,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=iPhone+13-03",
+      "sort_order": 3
+    },
+    {
+      "id": 25,
+      "product_id": 9,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+S24-01",
+      "sort_order": 1
+    },
+    {
+      "id": 26,
+      "product_id": 9,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+S24-02",
+      "sort_order": 2
+    },
+    {
+      "id": 27,
+      "product_id": 9,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Galaxy+S24-03",
+      "sort_order": 3
+    },
+    {
+      "id": 28,
+      "product_id": 10,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+S24+-01",
+      "sort_order": 1
+    },
+    {
+      "id": 29,
+      "product_id": 10,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+S24+-02",
+      "sort_order": 2
+    },
+    {
+      "id": 30,
+      "product_id": 10,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Galaxy+S24+-03",
+      "sort_order": 3
+    },
+    {
+      "id": 31,
+      "product_id": 11,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+S24+Ultra-01",
+      "sort_order": 1
+    },
+    {
+      "id": 32,
+      "product_id": 11,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Galaxy+S24+Ultra-02",
+      "sort_order": 2
+    },
+    {
+      "id": 33,
+      "product_id": 11,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Galaxy+S24+Ultra-03",
+      "sort_order": 3
+    },
+    {
+      "id": 34,
+      "product_id": 12,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+Z+Flip5-01",
+      "sort_order": 1
+    },
+    {
+      "id": 35,
+      "product_id": 12,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+Z+Flip5-02",
+      "sort_order": 2
+    },
+    {
+      "id": 36,
+      "product_id": 12,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+Z+Flip5-03",
+      "sort_order": 3
+    },
+    {
+      "id": 37,
+      "product_id": 13,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+Z+Fold5-01",
+      "sort_order": 1
+    },
+    {
+      "id": 38,
+      "product_id": 13,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+Z+Fold5-02",
+      "sort_order": 2
+    },
+    {
+      "id": 39,
+      "product_id": 13,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+Z+Fold5-03",
+      "sort_order": 3
+    },
+    {
+      "id": 40,
+      "product_id": 14,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Galaxy+A55-01",
+      "sort_order": 1
+    },
+    {
+      "id": 41,
+      "product_id": 14,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+A55-02",
+      "sort_order": 2
+    },
+    {
+      "id": 42,
+      "product_id": 14,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+A55-03",
+      "sort_order": 3
+    },
+    {
+      "id": 43,
+      "product_id": 15,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+A35-01",
+      "sort_order": 1
+    },
+    {
+      "id": 44,
+      "product_id": 15,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Galaxy+A35-02",
+      "sort_order": 2
+    },
+    {
+      "id": 45,
+      "product_id": 15,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Galaxy+A35-03",
+      "sort_order": 3
+    },
+    {
+      "id": 46,
+      "product_id": 16,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Xiaomi+14-01",
+      "sort_order": 1
+    },
+    {
+      "id": 47,
+      "product_id": 16,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Xiaomi+14-02",
+      "sort_order": 2
+    },
+    {
+      "id": 48,
+      "product_id": 16,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Xiaomi+14-03",
+      "sort_order": 3
+    },
+    {
+      "id": 49,
+      "product_id": 17,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Xiaomi+14+Ultra-01",
+      "sort_order": 1
+    },
+    {
+      "id": 50,
+      "product_id": 17,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Xiaomi+14+Ultra-02",
+      "sort_order": 2
+    },
+    {
+      "id": 51,
+      "product_id": 17,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Xiaomi+14+Ultra-03",
+      "sort_order": 3
+    },
+    {
+      "id": 52,
+      "product_id": 18,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Redmi+Note+13+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 53,
+      "product_id": 18,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Redmi+Note+13+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 54,
+      "product_id": 18,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Redmi+Note+13+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 55,
+      "product_id": 19,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Redmi+Note+13-01",
+      "sort_order": 1
+    },
+    {
+      "id": 56,
+      "product_id": 19,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Redmi+Note+13-02",
+      "sort_order": 2
+    },
+    {
+      "id": 57,
+      "product_id": 19,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Redmi+Note+13-03",
+      "sort_order": 3
+    },
+    {
+      "id": 58,
+      "product_id": 20,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=POCO+X6+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 59,
+      "product_id": 20,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=POCO+X6+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 60,
+      "product_id": 20,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=POCO+X6+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 61,
+      "product_id": 21,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=POCO+F6-01",
+      "sort_order": 1
+    },
+    {
+      "id": 62,
+      "product_id": 21,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=POCO+F6-02",
+      "sort_order": 2
+    },
+    {
+      "id": 63,
+      "product_id": 21,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=POCO+F6-03",
+      "sort_order": 3
+    },
+    {
+      "id": 64,
+      "product_id": 22,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+Find+X7-01",
+      "sort_order": 1
+    },
+    {
+      "id": 65,
+      "product_id": 22,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+Find+X7-02",
+      "sort_order": 2
+    },
+    {
+      "id": 66,
+      "product_id": 22,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=OPPO+Find+X7-03",
+      "sort_order": 3
+    },
+    {
+      "id": 67,
+      "product_id": 23,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=OPPO+Reno11-01",
+      "sort_order": 1
+    },
+    {
+      "id": 68,
+      "product_id": 23,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=OPPO+Reno11-02",
+      "sort_order": 2
+    },
+    {
+      "id": 69,
+      "product_id": 23,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=OPPO+Reno11-03",
+      "sort_order": 3
+    },
+    {
+      "id": 70,
+      "product_id": 24,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+Reno11+F-01",
+      "sort_order": 1
+    },
+    {
+      "id": 71,
+      "product_id": 24,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=OPPO+Reno11+F-02",
+      "sort_order": 2
+    },
+    {
+      "id": 72,
+      "product_id": 24,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=OPPO+Reno11+F-03",
+      "sort_order": 3
+    },
+    {
+      "id": 73,
+      "product_id": 25,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=OPPO+A79-01",
+      "sort_order": 1
+    },
+    {
+      "id": 74,
+      "product_id": 25,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=OPPO+A79-02",
+      "sort_order": 2
+    },
+    {
+      "id": 75,
+      "product_id": 25,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=OPPO+A79-03",
+      "sort_order": 3
+    },
+    {
+      "id": 76,
+      "product_id": 26,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=OPPO+Find+N3+Flip-01",
+      "sort_order": 1
+    },
+    {
+      "id": 77,
+      "product_id": 26,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+Find+N3+Flip-02",
+      "sort_order": 2
+    },
+    {
+      "id": 78,
+      "product_id": 26,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=OPPO+Find+N3+Flip-03",
+      "sort_order": 3
+    },
+    {
+      "id": 79,
+      "product_id": 27,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=vivo+V30-01",
+      "sort_order": 1
+    },
+    {
+      "id": 80,
+      "product_id": 27,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=vivo+V30-02",
+      "sort_order": 2
+    },
+    {
+      "id": 81,
+      "product_id": 27,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=vivo+V30-03",
+      "sort_order": 3
+    },
+    {
+      "id": 82,
+      "product_id": 28,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=vivo+V29-01",
+      "sort_order": 1
+    },
+    {
+      "id": 83,
+      "product_id": 28,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=vivo+V29-02",
+      "sort_order": 2
+    },
+    {
+      "id": 84,
+      "product_id": 28,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=vivo+V29-03",
+      "sort_order": 3
+    },
+    {
+      "id": 85,
+      "product_id": 29,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=vivo+X100-01",
+      "sort_order": 1
+    },
+    {
+      "id": 86,
+      "product_id": 29,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=vivo+X100-02",
+      "sort_order": 2
+    },
+    {
+      "id": 87,
+      "product_id": 29,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=vivo+X100-03",
+      "sort_order": 3
+    },
+    {
+      "id": 88,
+      "product_id": 30,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=vivo+Y100-01",
+      "sort_order": 1
+    },
+    {
+      "id": 89,
+      "product_id": 30,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=vivo+Y100-02",
+      "sort_order": 2
+    },
+    {
+      "id": 90,
+      "product_id": 30,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=vivo+Y100-03",
+      "sort_order": 3
+    },
+    {
+      "id": 91,
+      "product_id": 31,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=realme+12+Pro+-01",
+      "sort_order": 1
+    },
+    {
+      "id": 92,
+      "product_id": 31,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=realme+12+Pro+-02",
+      "sort_order": 2
+    },
+    {
+      "id": 93,
+      "product_id": 31,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=realme+12+Pro+-03",
+      "sort_order": 3
+    },
+    {
+      "id": 94,
+      "product_id": 32,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=realme+GT+6-01",
+      "sort_order": 1
+    },
+    {
+      "id": 95,
+      "product_id": 32,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=realme+GT+6-02",
+      "sort_order": 2
+    },
+    {
+      "id": 96,
+      "product_id": 32,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=realme+GT+6-03",
+      "sort_order": 3
+    },
+    {
+      "id": 97,
+      "product_id": 33,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=realme+C67-01",
+      "sort_order": 1
+    },
+    {
+      "id": 98,
+      "product_id": 33,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=realme+C67-02",
+      "sort_order": 2
+    },
+    {
+      "id": 99,
+      "product_id": 33,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=realme+C67-03",
+      "sort_order": 3
+    },
+    {
+      "id": 100,
+      "product_id": 34,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=realme+11+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 101,
+      "product_id": 34,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=realme+11+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 102,
+      "product_id": 34,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=realme+11+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 103,
+      "product_id": 35,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=HONOR+200-01",
+      "sort_order": 1
+    },
+    {
+      "id": 104,
+      "product_id": 35,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=HONOR+200-02",
+      "sort_order": 2
+    },
+    {
+      "id": 105,
+      "product_id": 35,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=HONOR+200-03",
+      "sort_order": 3
+    },
+    {
+      "id": 106,
+      "product_id": 36,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=HONOR+X9b-01",
+      "sort_order": 1
+    },
+    {
+      "id": 107,
+      "product_id": 36,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=HONOR+X9b-02",
+      "sort_order": 2
+    },
+    {
+      "id": 108,
+      "product_id": 36,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=HONOR+X9b-03",
+      "sort_order": 3
+    },
+    {
+      "id": 109,
+      "product_id": 37,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=HONOR+Magic6+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 110,
+      "product_id": 37,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=HONOR+Magic6+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 111,
+      "product_id": 37,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=HONOR+Magic6+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 112,
+      "product_id": 38,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=HONOR+90-01",
+      "sort_order": 1
+    },
+    {
+      "id": 113,
+      "product_id": 38,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=HONOR+90-02",
+      "sort_order": 2
+    },
+    {
+      "id": 114,
+      "product_id": 38,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=HONOR+90-03",
+      "sort_order": 3
+    },
+    {
+      "id": 115,
+      "product_id": 39,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+9-01",
+      "sort_order": 1
+    },
+    {
+      "id": 116,
+      "product_id": 39,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Pixel+9-02",
+      "sort_order": 2
+    },
+    {
+      "id": 117,
+      "product_id": 39,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Pixel+9-03",
+      "sort_order": 3
+    },
+    {
+      "id": 118,
+      "product_id": 40,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+9+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 119,
+      "product_id": 40,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Pixel+9+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 120,
+      "product_id": 40,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+9+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 121,
+      "product_id": 41,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+8-01",
+      "sort_order": 1
+    },
+    {
+      "id": 122,
+      "product_id": 41,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+8-02",
+      "sort_order": 2
+    },
+    {
+      "id": 123,
+      "product_id": 41,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+8-03",
+      "sort_order": 3
+    },
+    {
+      "id": 124,
+      "product_id": 42,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+8+Pro-01",
+      "sort_order": 1
+    },
+    {
+      "id": 125,
+      "product_id": 42,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+8+Pro-02",
+      "sort_order": 2
+    },
+    {
+      "id": 126,
+      "product_id": 42,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Pixel+8+Pro-03",
+      "sort_order": 3
+    },
+    {
+      "id": 127,
+      "product_id": 43,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+7a-01",
+      "sort_order": 1
+    },
+    {
+      "id": 128,
+      "product_id": 43,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+7a-02",
+      "sort_order": 2
+    },
+    {
+      "id": 129,
+      "product_id": 43,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+7a-03",
+      "sort_order": 3
+    },
+    {
+      "id": 130,
+      "product_id": 44,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Galaxy+M55-01",
+      "sort_order": 1
+    },
+    {
+      "id": 131,
+      "product_id": 44,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+M55-02",
+      "sort_order": 2
+    },
+    {
+      "id": 132,
+      "product_id": 44,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Galaxy+M55-03",
+      "sort_order": 3
+    },
+    {
+      "id": 133,
+      "product_id": 45,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Redmi+13-01",
+      "sort_order": 1
+    },
+    {
+      "id": 134,
+      "product_id": 45,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=Redmi+13-02",
+      "sort_order": 2
+    },
+    {
+      "id": 135,
+      "product_id": 45,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Redmi+13-03",
+      "sort_order": 3
+    },
+    {
+      "id": 136,
+      "product_id": 46,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=OPPO+A98-01",
+      "sort_order": 1
+    },
+    {
+      "id": 137,
+      "product_id": 46,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+A98-02",
+      "sort_order": 2
+    },
+    {
+      "id": 138,
+      "product_id": 46,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=OPPO+A98-03",
+      "sort_order": 3
+    },
+    {
+      "id": 139,
+      "product_id": 47,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=vivo+Y36-01",
+      "sort_order": 1
+    },
+    {
+      "id": 140,
+      "product_id": 47,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=vivo+Y36-02",
+      "sort_order": 2
+    },
+    {
+      "id": 141,
+      "product_id": 47,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=vivo+Y36-03",
+      "sort_order": 3
+    },
+    {
+      "id": 142,
+      "product_id": 48,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=realme+Narzo+70-01",
+      "sort_order": 1
+    },
+    {
+      "id": 143,
+      "product_id": 48,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=realme+Narzo+70-02",
+      "sort_order": 2
+    },
+    {
+      "id": 144,
+      "product_id": 48,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=realme+Narzo+70-03",
+      "sort_order": 3
+    },
+    {
+      "id": 145,
+      "product_id": 49,
+      "image_url": "https://placehold.co/800x800/0f172a/ffffff?text=HONOR+X8b-01",
+      "sort_order": 1
+    },
+    {
+      "id": 146,
+      "product_id": 49,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=HONOR+X8b-02",
+      "sort_order": 2
+    },
+    {
+      "id": 147,
+      "product_id": 49,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=HONOR+X8b-03",
+      "sort_order": 3
+    },
+    {
+      "id": 148,
+      "product_id": 50,
+      "image_url": "https://placehold.co/800x800/334155/ffffff?text=Pixel+Fold-01",
+      "sort_order": 1
+    },
+    {
+      "id": 149,
+      "product_id": 50,
+      "image_url": "https://placehold.co/800x800/7c3aed/ffffff?text=Pixel+Fold-02",
+      "sort_order": 2
+    },
+    {
+      "id": 150,
+      "product_id": 50,
+      "image_url": "https://placehold.co/800x800/1d4ed8/ffffff?text=Pixel+Fold-03",
+      "sort_order": 3
+    }
+  ],
+  "variants": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 10990000,
+      "stock_qty": 5,
+      "sku": "SKU-1-1-xan"
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 12990000,
+      "stock_qty": 9,
+      "sku": "SKU-1-2-tm"
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 15990000,
+      "stock_qty": 10,
+      "sku": "SKU-1-3-vng"
+    },
+    {
+      "id": 4,
+      "product_id": 2,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 11,
+      "sku": "SKU-2-1-tm"
+    },
+    {
+      "id": 5,
+      "product_id": 2,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 7,
+      "sku": "SKU-2-2-vng"
+    },
+    {
+      "id": 6,
+      "product_id": 2,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 9,
+      "sku": "SKU-2-3-tit"
+    },
+    {
+      "id": 7,
+      "product_id": 3,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 10990000,
+      "stock_qty": 21,
+      "sku": "SKU-3-1-vng"
+    },
+    {
+      "id": 8,
+      "product_id": 3,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 12990000,
+      "stock_qty": 9,
+      "sku": "SKU-3-2-tit"
+    },
+    {
+      "id": 9,
+      "product_id": 3,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 15990000,
+      "stock_qty": 25,
+      "sku": "SKU-3-3-hng"
+    },
+    {
+      "id": 10,
+      "product_id": 4,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 25,
+      "sku": "SKU-4-1-tit"
+    },
+    {
+      "id": 11,
+      "product_id": 4,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 24,
+      "sku": "SKU-4-2-hng"
+    },
+    {
+      "id": 12,
+      "product_id": 4,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 23,
+      "sku": "SKU-4-3-bc"
+    },
+    {
+      "id": 13,
+      "product_id": 5,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 11,
+      "sku": "SKU-5-1-hng"
+    },
+    {
+      "id": 14,
+      "product_id": 5,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 5,
+      "sku": "SKU-5-2-bc"
+    },
+    {
+      "id": 15,
+      "product_id": 5,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 9,
+      "sku": "SKU-5-3-en"
+    },
+    {
+      "id": 16,
+      "product_id": 6,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 10,
+      "sku": "SKU-6-1-bc"
+    },
+    {
+      "id": 17,
+      "product_id": 6,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 7,
+      "sku": "SKU-6-2-en"
+    },
+    {
+      "id": 18,
+      "product_id": 6,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 19,
+      "sku": "SKU-6-3-trn"
+    },
+    {
+      "id": 19,
+      "product_id": 7,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 8990000,
+      "stock_qty": 24,
+      "sku": "SKU-7-1-en"
+    },
+    {
+      "id": 20,
+      "product_id": 7,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 10990000,
+      "stock_qty": 26,
+      "sku": "SKU-7-2-trn"
+    },
+    {
+      "id": 21,
+      "product_id": 7,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 13990000,
+      "stock_qty": 6,
+      "sku": "SKU-7-3-xan"
+    },
+    {
+      "id": 22,
+      "product_id": 8,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 7,
+      "sku": "SKU-8-1-trn"
+    },
+    {
+      "id": 23,
+      "product_id": 8,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 14,
+      "sku": "SKU-8-2-xan"
+    },
+    {
+      "id": 24,
+      "product_id": 8,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 27,
+      "sku": "SKU-8-3-tm"
+    },
+    {
+      "id": 25,
+      "product_id": 9,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 7,
+      "sku": "SKU-9-1-xan"
+    },
+    {
+      "id": 26,
+      "product_id": 9,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 24,
+      "sku": "SKU-9-2-tm"
+    },
+    {
+      "id": 27,
+      "product_id": 9,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 18,
+      "sku": "SKU-9-3-vng"
+    },
+    {
+      "id": 28,
+      "product_id": 10,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 10,
+      "sku": "SKU-10-1-tm"
+    },
+    {
+      "id": 29,
+      "product_id": 10,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 5,
+      "sku": "SKU-10-2-vng"
+    },
+    {
+      "id": 30,
+      "product_id": 10,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 13,
+      "sku": "SKU-10-3-tit"
+    },
+    {
+      "id": 31,
+      "product_id": 11,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 26,
+      "sku": "SKU-11-1-vng"
+    },
+    {
+      "id": 32,
+      "product_id": 11,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 21,
+      "sku": "SKU-11-2-tit"
+    },
+    {
+      "id": 33,
+      "product_id": 11,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 21,
+      "sku": "SKU-11-3-hng"
+    },
+    {
+      "id": 34,
+      "product_id": 12,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 29990000,
+      "stock_qty": 26,
+      "sku": "SKU-12-1-tit"
+    },
+    {
+      "id": 35,
+      "product_id": 12,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 31990000,
+      "stock_qty": 13,
+      "sku": "SKU-12-2-hng"
+    },
+    {
+      "id": 36,
+      "product_id": 12,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 34990000,
+      "stock_qty": 28,
+      "sku": "SKU-12-3-bc"
+    },
+    {
+      "id": 37,
+      "product_id": 13,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 5,
+      "sku": "SKU-13-1-hng"
+    },
+    {
+      "id": 38,
+      "product_id": 13,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 27,
+      "sku": "SKU-13-2-bc"
+    },
+    {
+      "id": 39,
+      "product_id": 13,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 30,
+      "sku": "SKU-13-3-en"
+    },
+    {
+      "id": 40,
+      "product_id": 14,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 25990000,
+      "stock_qty": 7,
+      "sku": "SKU-14-1-bc"
+    },
+    {
+      "id": 41,
+      "product_id": 14,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 27990000,
+      "stock_qty": 9,
+      "sku": "SKU-14-2-en"
+    },
+    {
+      "id": 42,
+      "product_id": 14,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 30990000,
+      "stock_qty": 12,
+      "sku": "SKU-14-3-trn"
+    },
+    {
+      "id": 43,
+      "product_id": 15,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 22,
+      "sku": "SKU-15-1-en"
+    },
+    {
+      "id": 44,
+      "product_id": 15,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 5,
+      "sku": "SKU-15-2-trn"
+    },
+    {
+      "id": 45,
+      "product_id": 15,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 24,
+      "sku": "SKU-15-3-xan"
+    },
+    {
+      "id": 46,
+      "product_id": 16,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 10990000,
+      "stock_qty": 15,
+      "sku": "SKU-16-1-trn"
+    },
+    {
+      "id": 47,
+      "product_id": 16,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 12990000,
+      "stock_qty": 7,
+      "sku": "SKU-16-2-xan"
+    },
+    {
+      "id": 48,
+      "product_id": 16,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 15990000,
+      "stock_qty": 24,
+      "sku": "SKU-16-3-tm"
+    },
+    {
+      "id": 49,
+      "product_id": 17,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 14,
+      "sku": "SKU-17-1-xan"
+    },
+    {
+      "id": 50,
+      "product_id": 17,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 12,
+      "sku": "SKU-17-2-tm"
+    },
+    {
+      "id": 51,
+      "product_id": 17,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 8,
+      "sku": "SKU-17-3-vng"
+    },
+    {
+      "id": 52,
+      "product_id": 18,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 29990000,
+      "stock_qty": 12,
+      "sku": "SKU-18-1-tm"
+    },
+    {
+      "id": 53,
+      "product_id": 18,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 31990000,
+      "stock_qty": 22,
+      "sku": "SKU-18-2-vng"
+    },
+    {
+      "id": 54,
+      "product_id": 18,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 34990000,
+      "stock_qty": 9,
+      "sku": "SKU-18-3-tit"
+    },
+    {
+      "id": 55,
+      "product_id": 19,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 27,
+      "sku": "SKU-19-1-vng"
+    },
+    {
+      "id": 56,
+      "product_id": 19,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 7,
+      "sku": "SKU-19-2-tit"
+    },
+    {
+      "id": 57,
+      "product_id": 19,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 23,
+      "sku": "SKU-19-3-hng"
+    },
+    {
+      "id": 58,
+      "product_id": 20,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 16,
+      "sku": "SKU-20-1-tit"
+    },
+    {
+      "id": 59,
+      "product_id": 20,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 7,
+      "sku": "SKU-20-2-hng"
+    },
+    {
+      "id": 60,
+      "product_id": 20,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 4,
+      "sku": "SKU-20-3-bc"
+    },
+    {
+      "id": 61,
+      "product_id": 21,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 3,
+      "sku": "SKU-21-1-hng"
+    },
+    {
+      "id": 62,
+      "product_id": 21,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 8,
+      "sku": "SKU-21-2-bc"
+    },
+    {
+      "id": 63,
+      "product_id": 21,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 26,
+      "sku": "SKU-21-3-en"
+    },
+    {
+      "id": 64,
+      "product_id": 22,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 14,
+      "sku": "SKU-22-1-bc"
+    },
+    {
+      "id": 65,
+      "product_id": 22,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 12,
+      "sku": "SKU-22-2-en"
+    },
+    {
+      "id": 66,
+      "product_id": 22,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 29,
+      "sku": "SKU-22-3-trn"
+    },
+    {
+      "id": 67,
+      "product_id": 23,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 11,
+      "sku": "SKU-23-1-en"
+    },
+    {
+      "id": 68,
+      "product_id": 23,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 8,
+      "sku": "SKU-23-2-trn"
+    },
+    {
+      "id": 69,
+      "product_id": 23,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 21,
+      "sku": "SKU-23-3-xan"
+    },
+    {
+      "id": 70,
+      "product_id": 24,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 25,
+      "sku": "SKU-24-1-trn"
+    },
+    {
+      "id": 71,
+      "product_id": 24,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 16,
+      "sku": "SKU-24-2-xan"
+    },
+    {
+      "id": 72,
+      "product_id": 24,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 3,
+      "sku": "SKU-24-3-tm"
+    },
+    {
+      "id": 73,
+      "product_id": 25,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 25,
+      "sku": "SKU-25-1-xan"
+    },
+    {
+      "id": 74,
+      "product_id": 25,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 12,
+      "sku": "SKU-25-2-tm"
+    },
+    {
+      "id": 75,
+      "product_id": 25,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 20,
+      "sku": "SKU-25-3-vng"
+    },
+    {
+      "id": 76,
+      "product_id": 26,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 12990000,
+      "stock_qty": 28,
+      "sku": "SKU-26-1-tm"
+    },
+    {
+      "id": 77,
+      "product_id": 26,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 14990000,
+      "stock_qty": 21,
+      "sku": "SKU-26-2-vng"
+    },
+    {
+      "id": 78,
+      "product_id": 26,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 17990000,
+      "stock_qty": 22,
+      "sku": "SKU-26-3-tit"
+    },
+    {
+      "id": 79,
+      "product_id": 27,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 24,
+      "sku": "SKU-27-1-vng"
+    },
+    {
+      "id": 80,
+      "product_id": 27,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 12,
+      "sku": "SKU-27-2-tit"
+    },
+    {
+      "id": 81,
+      "product_id": 27,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 10,
+      "sku": "SKU-27-3-hng"
+    },
+    {
+      "id": 82,
+      "product_id": 28,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 10,
+      "sku": "SKU-28-1-tit"
+    },
+    {
+      "id": 83,
+      "product_id": 28,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 7,
+      "sku": "SKU-28-2-hng"
+    },
+    {
+      "id": 84,
+      "product_id": 28,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 23,
+      "sku": "SKU-28-3-bc"
+    },
+    {
+      "id": 85,
+      "product_id": 29,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 8990000,
+      "stock_qty": 27,
+      "sku": "SKU-29-1-hng"
+    },
+    {
+      "id": 86,
+      "product_id": 29,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 10990000,
+      "stock_qty": 17,
+      "sku": "SKU-29-2-bc"
+    },
+    {
+      "id": 87,
+      "product_id": 29,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 13990000,
+      "stock_qty": 22,
+      "sku": "SKU-29-3-en"
+    },
+    {
+      "id": 88,
+      "product_id": 30,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 5,
+      "sku": "SKU-30-1-bc"
+    },
+    {
+      "id": 89,
+      "product_id": 30,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 25,
+      "sku": "SKU-30-2-en"
+    },
+    {
+      "id": 90,
+      "product_id": 30,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 12,
+      "sku": "SKU-30-3-trn"
+    },
+    {
+      "id": 91,
+      "product_id": 31,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 14990000,
+      "stock_qty": 16,
+      "sku": "SKU-31-1-en"
+    },
+    {
+      "id": 92,
+      "product_id": 31,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 16990000,
+      "stock_qty": 13,
+      "sku": "SKU-31-2-trn"
+    },
+    {
+      "id": 93,
+      "product_id": 31,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 19990000,
+      "stock_qty": 20,
+      "sku": "SKU-31-3-xan"
+    },
+    {
+      "id": 94,
+      "product_id": 32,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 29990000,
+      "stock_qty": 30,
+      "sku": "SKU-32-1-trn"
+    },
+    {
+      "id": 95,
+      "product_id": 32,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 31990000,
+      "stock_qty": 29,
+      "sku": "SKU-32-2-xan"
+    },
+    {
+      "id": 96,
+      "product_id": 32,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 34990000,
+      "stock_qty": 16,
+      "sku": "SKU-32-3-tm"
+    },
+    {
+      "id": 97,
+      "product_id": 33,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 21,
+      "sku": "SKU-33-1-xan"
+    },
+    {
+      "id": 98,
+      "product_id": 33,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 21,
+      "sku": "SKU-33-2-tm"
+    },
+    {
+      "id": 99,
+      "product_id": 33,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 24,
+      "sku": "SKU-33-3-vng"
+    },
+    {
+      "id": 100,
+      "product_id": 34,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 8990000,
+      "stock_qty": 27,
+      "sku": "SKU-34-1-tm"
+    },
+    {
+      "id": 101,
+      "product_id": 34,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 10990000,
+      "stock_qty": 15,
+      "sku": "SKU-34-2-vng"
+    },
+    {
+      "id": 102,
+      "product_id": 34,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 13990000,
+      "stock_qty": 11,
+      "sku": "SKU-34-3-tit"
+    },
+    {
+      "id": 103,
+      "product_id": 35,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 25990000,
+      "stock_qty": 22,
+      "sku": "SKU-35-1-vng"
+    },
+    {
+      "id": 104,
+      "product_id": 35,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 27990000,
+      "stock_qty": 7,
+      "sku": "SKU-35-2-tit"
+    },
+    {
+      "id": 105,
+      "product_id": 35,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 30990000,
+      "stock_qty": 10,
+      "sku": "SKU-35-3-hng"
+    },
+    {
+      "id": 106,
+      "product_id": 36,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 12990000,
+      "stock_qty": 6,
+      "sku": "SKU-36-1-tit"
+    },
+    {
+      "id": 107,
+      "product_id": 36,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 14990000,
+      "stock_qty": 21,
+      "sku": "SKU-36-2-hng"
+    },
+    {
+      "id": 108,
+      "product_id": 36,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 17990000,
+      "stock_qty": 3,
+      "sku": "SKU-36-3-bc"
+    },
+    {
+      "id": 109,
+      "product_id": 37,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 20,
+      "sku": "SKU-37-1-hng"
+    },
+    {
+      "id": 110,
+      "product_id": 37,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 16,
+      "sku": "SKU-37-2-bc"
+    },
+    {
+      "id": 111,
+      "product_id": 37,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 24,
+      "sku": "SKU-37-3-en"
+    },
+    {
+      "id": 112,
+      "product_id": 38,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 8,
+      "sku": "SKU-38-1-bc"
+    },
+    {
+      "id": 113,
+      "product_id": 38,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 26,
+      "sku": "SKU-38-2-en"
+    },
+    {
+      "id": 114,
+      "product_id": 38,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 19,
+      "sku": "SKU-38-3-trn"
+    },
+    {
+      "id": 115,
+      "product_id": 39,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 13,
+      "sku": "SKU-39-1-en"
+    },
+    {
+      "id": 116,
+      "product_id": 39,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 3,
+      "sku": "SKU-39-2-trn"
+    },
+    {
+      "id": 117,
+      "product_id": 39,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 18,
+      "sku": "SKU-39-3-xan"
+    },
+    {
+      "id": 118,
+      "product_id": 40,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 26,
+      "sku": "SKU-40-1-trn"
+    },
+    {
+      "id": 119,
+      "product_id": 40,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 16,
+      "sku": "SKU-40-2-xan"
+    },
+    {
+      "id": 120,
+      "product_id": 40,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 18,
+      "sku": "SKU-40-3-tm"
+    },
+    {
+      "id": 121,
+      "product_id": 41,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 18,
+      "sku": "SKU-41-1-xan"
+    },
+    {
+      "id": 122,
+      "product_id": 41,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 20,
+      "sku": "SKU-41-2-tm"
+    },
+    {
+      "id": 123,
+      "product_id": 41,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 19,
+      "sku": "SKU-41-3-vng"
+    },
+    {
+      "id": 124,
+      "product_id": 42,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 21990000,
+      "stock_qty": 26,
+      "sku": "SKU-42-1-tm"
+    },
+    {
+      "id": 125,
+      "product_id": 42,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 23990000,
+      "stock_qty": 20,
+      "sku": "SKU-42-2-vng"
+    },
+    {
+      "id": 126,
+      "product_id": 42,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 26990000,
+      "stock_qty": 27,
+      "sku": "SKU-42-3-tit"
+    },
+    {
+      "id": 127,
+      "product_id": 43,
+      "color": "Vàng",
+      "storage": "128GB",
+      "price": 12990000,
+      "stock_qty": 8,
+      "sku": "SKU-43-1-vng"
+    },
+    {
+      "id": 128,
+      "product_id": 43,
+      "color": "Titan",
+      "storage": "256GB",
+      "price": 14990000,
+      "stock_qty": 12,
+      "sku": "SKU-43-2-tit"
+    },
+    {
+      "id": 129,
+      "product_id": 43,
+      "color": "Hồng",
+      "storage": "512GB",
+      "price": 17990000,
+      "stock_qty": 3,
+      "sku": "SKU-43-3-hng"
+    },
+    {
+      "id": 130,
+      "product_id": 44,
+      "color": "Titan",
+      "storage": "128GB",
+      "price": 34990000,
+      "stock_qty": 17,
+      "sku": "SKU-44-1-tit"
+    },
+    {
+      "id": 131,
+      "product_id": 44,
+      "color": "Hồng",
+      "storage": "256GB",
+      "price": 36990000,
+      "stock_qty": 13,
+      "sku": "SKU-44-2-hng"
+    },
+    {
+      "id": 132,
+      "product_id": 44,
+      "color": "Bạc",
+      "storage": "512GB",
+      "price": 39990000,
+      "stock_qty": 8,
+      "sku": "SKU-44-3-bc"
+    },
+    {
+      "id": 133,
+      "product_id": 45,
+      "color": "Hồng",
+      "storage": "128GB",
+      "price": 8990000,
+      "stock_qty": 6,
+      "sku": "SKU-45-1-hng"
+    },
+    {
+      "id": 134,
+      "product_id": 45,
+      "color": "Bạc",
+      "storage": "256GB",
+      "price": 10990000,
+      "stock_qty": 20,
+      "sku": "SKU-45-2-bc"
+    },
+    {
+      "id": 135,
+      "product_id": 45,
+      "color": "Đen",
+      "storage": "512GB",
+      "price": 13990000,
+      "stock_qty": 27,
+      "sku": "SKU-45-3-en"
+    },
+    {
+      "id": 136,
+      "product_id": 46,
+      "color": "Bạc",
+      "storage": "128GB",
+      "price": 25990000,
+      "stock_qty": 11,
+      "sku": "SKU-46-1-bc"
+    },
+    {
+      "id": 137,
+      "product_id": 46,
+      "color": "Đen",
+      "storage": "256GB",
+      "price": 27990000,
+      "stock_qty": 24,
+      "sku": "SKU-46-2-en"
+    },
+    {
+      "id": 138,
+      "product_id": 46,
+      "color": "Trắng",
+      "storage": "512GB",
+      "price": 30990000,
+      "stock_qty": 5,
+      "sku": "SKU-46-3-trn"
+    },
+    {
+      "id": 139,
+      "product_id": 47,
+      "color": "Đen",
+      "storage": "128GB",
+      "price": 12990000,
+      "stock_qty": 25,
+      "sku": "SKU-47-1-en"
+    },
+    {
+      "id": 140,
+      "product_id": 47,
+      "color": "Trắng",
+      "storage": "256GB",
+      "price": 14990000,
+      "stock_qty": 30,
+      "sku": "SKU-47-2-trn"
+    },
+    {
+      "id": 141,
+      "product_id": 47,
+      "color": "Xanh",
+      "storage": "512GB",
+      "price": 17990000,
+      "stock_qty": 17,
+      "sku": "SKU-47-3-xan"
+    },
+    {
+      "id": 142,
+      "product_id": 48,
+      "color": "Trắng",
+      "storage": "128GB",
+      "price": 10990000,
+      "stock_qty": 8,
+      "sku": "SKU-48-1-trn"
+    },
+    {
+      "id": 143,
+      "product_id": 48,
+      "color": "Xanh",
+      "storage": "256GB",
+      "price": 12990000,
+      "stock_qty": 28,
+      "sku": "SKU-48-2-xan"
+    },
+    {
+      "id": 144,
+      "product_id": 48,
+      "color": "Tím",
+      "storage": "512GB",
+      "price": 15990000,
+      "stock_qty": 12,
+      "sku": "SKU-48-3-tm"
+    },
+    {
+      "id": 145,
+      "product_id": 49,
+      "color": "Xanh",
+      "storage": "128GB",
+      "price": 17990000,
+      "stock_qty": 22,
+      "sku": "SKU-49-1-xan"
+    },
+    {
+      "id": 146,
+      "product_id": 49,
+      "color": "Tím",
+      "storage": "256GB",
+      "price": 19990000,
+      "stock_qty": 11,
+      "sku": "SKU-49-2-tm"
+    },
+    {
+      "id": 147,
+      "product_id": 49,
+      "color": "Vàng",
+      "storage": "512GB",
+      "price": 22990000,
+      "stock_qty": 3,
+      "sku": "SKU-49-3-vng"
+    },
+    {
+      "id": 148,
+      "product_id": 50,
+      "color": "Tím",
+      "storage": "128GB",
+      "price": 10990000,
+      "stock_qty": 21,
+      "sku": "SKU-50-1-tm"
+    },
+    {
+      "id": 149,
+      "product_id": 50,
+      "color": "Vàng",
+      "storage": "256GB",
+      "price": 12990000,
+      "stock_qty": 16,
+      "sku": "SKU-50-2-vng"
+    },
+    {
+      "id": 150,
+      "product_id": 50,
+      "color": "Titan",
+      "storage": "512GB",
+      "price": 15990000,
+      "stock_qty": 23,
+      "sku": "SKU-50-3-tit"
+    }
+  ],
+  "specs": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "product_id": 1,
+      "name": "Chip",
+      "value": "Exynos 1480",
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "product_id": 1,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 4,
+      "product_id": 1,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 5,
+      "product_id": 1,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 6,
+      "product_id": 1,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 7,
+      "product_id": 1,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 8,
+      "product_id": 1,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 9,
+      "product_id": 1,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 10,
+      "product_id": 2,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 11,
+      "product_id": 2,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 12,
+      "product_id": 2,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 13,
+      "product_id": 2,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 14,
+      "product_id": 2,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 15,
+      "product_id": 2,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 16,
+      "product_id": 2,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 17,
+      "product_id": 2,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 18,
+      "product_id": 2,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 19,
+      "product_id": 3,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 20,
+      "product_id": 3,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 21,
+      "product_id": 3,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 22,
+      "product_id": 3,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 23,
+      "product_id": 3,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 24,
+      "product_id": 3,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 25,
+      "product_id": 3,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 26,
+      "product_id": 3,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 27,
+      "product_id": 3,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 28,
+      "product_id": 4,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 29,
+      "product_id": 4,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 30,
+      "product_id": 4,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 31,
+      "product_id": 4,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 32,
+      "product_id": 4,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 33,
+      "product_id": 4,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 34,
+      "product_id": 4,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 35,
+      "product_id": 4,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 36,
+      "product_id": 4,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 37,
+      "product_id": 5,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 38,
+      "product_id": 5,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 39,
+      "product_id": 5,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 40,
+      "product_id": 5,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 41,
+      "product_id": 5,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 42,
+      "product_id": 5,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 43,
+      "product_id": 5,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 44,
+      "product_id": 5,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 45,
+      "product_id": 5,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 46,
+      "product_id": 6,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 47,
+      "product_id": 6,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 48,
+      "product_id": 6,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 49,
+      "product_id": 6,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 50,
+      "product_id": 6,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 51,
+      "product_id": 6,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 52,
+      "product_id": 6,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 53,
+      "product_id": 6,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 54,
+      "product_id": 6,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 55,
+      "product_id": 7,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 56,
+      "product_id": 7,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 57,
+      "product_id": 7,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 58,
+      "product_id": 7,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 59,
+      "product_id": 7,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 60,
+      "product_id": 7,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 61,
+      "product_id": 7,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 62,
+      "product_id": 7,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 63,
+      "product_id": 7,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 64,
+      "product_id": 8,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 65,
+      "product_id": 8,
+      "name": "Chip",
+      "value": "Exynos 1480",
+      "sort_order": 2
+    },
+    {
+      "id": 66,
+      "product_id": 8,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 67,
+      "product_id": 8,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 68,
+      "product_id": 8,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 69,
+      "product_id": 8,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 70,
+      "product_id": 8,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 71,
+      "product_id": 8,
+      "name": "Hệ điều hành",
+      "value": "iOS 18",
+      "sort_order": 8
+    },
+    {
+      "id": 72,
+      "product_id": 8,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 73,
+      "product_id": 9,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 74,
+      "product_id": 9,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 75,
+      "product_id": 9,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 76,
+      "product_id": 9,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 77,
+      "product_id": 9,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 78,
+      "product_id": 9,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 79,
+      "product_id": 9,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 80,
+      "product_id": 9,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 81,
+      "product_id": 9,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 82,
+      "product_id": 10,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 83,
+      "product_id": 10,
+      "name": "Chip",
+      "value": "Exynos 1480",
+      "sort_order": 2
+    },
+    {
+      "id": 84,
+      "product_id": 10,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 85,
+      "product_id": 10,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 86,
+      "product_id": 10,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 87,
+      "product_id": 10,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 88,
+      "product_id": 10,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 89,
+      "product_id": 10,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 90,
+      "product_id": 10,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 91,
+      "product_id": 11,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 92,
+      "product_id": 11,
+      "name": "Chip",
+      "value": "A17 Pro",
+      "sort_order": 2
+    },
+    {
+      "id": 93,
+      "product_id": 11,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 94,
+      "product_id": 11,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 95,
+      "product_id": 11,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 96,
+      "product_id": 11,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 97,
+      "product_id": 11,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 98,
+      "product_id": 11,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 99,
+      "product_id": 11,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 100,
+      "product_id": 12,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 101,
+      "product_id": 12,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 102,
+      "product_id": 12,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 103,
+      "product_id": 12,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 104,
+      "product_id": 12,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 105,
+      "product_id": 12,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 106,
+      "product_id": 12,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 107,
+      "product_id": 12,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 108,
+      "product_id": 12,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 109,
+      "product_id": 13,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 110,
+      "product_id": 13,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 111,
+      "product_id": 13,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 112,
+      "product_id": 13,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 113,
+      "product_id": 13,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 114,
+      "product_id": 13,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 115,
+      "product_id": 13,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 116,
+      "product_id": 13,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 117,
+      "product_id": 13,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 118,
+      "product_id": 14,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 119,
+      "product_id": 14,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 120,
+      "product_id": 14,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 121,
+      "product_id": 14,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 122,
+      "product_id": 14,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 123,
+      "product_id": 14,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 124,
+      "product_id": 14,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 125,
+      "product_id": 14,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 126,
+      "product_id": 14,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 127,
+      "product_id": 15,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 128,
+      "product_id": 15,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 129,
+      "product_id": 15,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 130,
+      "product_id": 15,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 131,
+      "product_id": 15,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 132,
+      "product_id": 15,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 133,
+      "product_id": 15,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 134,
+      "product_id": 15,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 135,
+      "product_id": 15,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 136,
+      "product_id": 16,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 137,
+      "product_id": 16,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 138,
+      "product_id": 16,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 139,
+      "product_id": 16,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 140,
+      "product_id": 16,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 141,
+      "product_id": 16,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 142,
+      "product_id": 16,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 143,
+      "product_id": 16,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 144,
+      "product_id": 16,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 145,
+      "product_id": 17,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 146,
+      "product_id": 17,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 147,
+      "product_id": 17,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 148,
+      "product_id": 17,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 149,
+      "product_id": 17,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 150,
+      "product_id": 17,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 151,
+      "product_id": 17,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 152,
+      "product_id": 17,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 153,
+      "product_id": 17,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 154,
+      "product_id": 18,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 155,
+      "product_id": 18,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 156,
+      "product_id": 18,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 157,
+      "product_id": 18,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 158,
+      "product_id": 18,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 159,
+      "product_id": 18,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 160,
+      "product_id": 18,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 161,
+      "product_id": 18,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 162,
+      "product_id": 18,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 163,
+      "product_id": 19,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 164,
+      "product_id": 19,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 165,
+      "product_id": 19,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 166,
+      "product_id": 19,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 167,
+      "product_id": 19,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 168,
+      "product_id": 19,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 169,
+      "product_id": 19,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 170,
+      "product_id": 19,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 171,
+      "product_id": 19,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 172,
+      "product_id": 20,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 173,
+      "product_id": 20,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 174,
+      "product_id": 20,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 175,
+      "product_id": 20,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 176,
+      "product_id": 20,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 177,
+      "product_id": 20,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 178,
+      "product_id": 20,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 179,
+      "product_id": 20,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 180,
+      "product_id": 20,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 181,
+      "product_id": 21,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 182,
+      "product_id": 21,
+      "name": "Chip",
+      "value": "Exynos 1480",
+      "sort_order": 2
+    },
+    {
+      "id": 183,
+      "product_id": 21,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 184,
+      "product_id": 21,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 185,
+      "product_id": 21,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 186,
+      "product_id": 21,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 187,
+      "product_id": 21,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 188,
+      "product_id": 21,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 189,
+      "product_id": 21,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 190,
+      "product_id": 22,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 191,
+      "product_id": 22,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 192,
+      "product_id": 22,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 193,
+      "product_id": 22,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 194,
+      "product_id": 22,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 195,
+      "product_id": 22,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 196,
+      "product_id": 22,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 197,
+      "product_id": 22,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 198,
+      "product_id": 22,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 199,
+      "product_id": 23,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 200,
+      "product_id": 23,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 201,
+      "product_id": 23,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 202,
+      "product_id": 23,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 203,
+      "product_id": 23,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 204,
+      "product_id": 23,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 205,
+      "product_id": 23,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 206,
+      "product_id": 23,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 207,
+      "product_id": 23,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 208,
+      "product_id": 24,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 209,
+      "product_id": 24,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 210,
+      "product_id": 24,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 211,
+      "product_id": 24,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 212,
+      "product_id": 24,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 213,
+      "product_id": 24,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 214,
+      "product_id": 24,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 215,
+      "product_id": 24,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 216,
+      "product_id": 24,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 217,
+      "product_id": 25,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 218,
+      "product_id": 25,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 219,
+      "product_id": 25,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 220,
+      "product_id": 25,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 221,
+      "product_id": 25,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 222,
+      "product_id": 25,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 223,
+      "product_id": 25,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 224,
+      "product_id": 25,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 225,
+      "product_id": 25,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 226,
+      "product_id": 26,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 227,
+      "product_id": 26,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 228,
+      "product_id": 26,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 229,
+      "product_id": 26,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 230,
+      "product_id": 26,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 231,
+      "product_id": 26,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 232,
+      "product_id": 26,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 233,
+      "product_id": 26,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 234,
+      "product_id": 26,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 235,
+      "product_id": 27,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 236,
+      "product_id": 27,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 237,
+      "product_id": 27,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 238,
+      "product_id": 27,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 239,
+      "product_id": 27,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 240,
+      "product_id": 27,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 241,
+      "product_id": 27,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 242,
+      "product_id": 27,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 243,
+      "product_id": 27,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 244,
+      "product_id": 28,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 245,
+      "product_id": 28,
+      "name": "Chip",
+      "value": "Tensor G4",
+      "sort_order": 2
+    },
+    {
+      "id": 246,
+      "product_id": 28,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 247,
+      "product_id": 28,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 248,
+      "product_id": 28,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 249,
+      "product_id": 28,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 250,
+      "product_id": 28,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 251,
+      "product_id": 28,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 252,
+      "product_id": 28,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 253,
+      "product_id": 29,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 254,
+      "product_id": 29,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 255,
+      "product_id": 29,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 256,
+      "product_id": 29,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 257,
+      "product_id": 29,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 258,
+      "product_id": 29,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 259,
+      "product_id": 29,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 260,
+      "product_id": 29,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 261,
+      "product_id": 29,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 262,
+      "product_id": 30,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 263,
+      "product_id": 30,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 264,
+      "product_id": 30,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 265,
+      "product_id": 30,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 266,
+      "product_id": 30,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 267,
+      "product_id": 30,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 268,
+      "product_id": 30,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 269,
+      "product_id": 30,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 270,
+      "product_id": 30,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 271,
+      "product_id": 31,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 272,
+      "product_id": 31,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 273,
+      "product_id": 31,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 274,
+      "product_id": 31,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 275,
+      "product_id": 31,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 276,
+      "product_id": 31,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 277,
+      "product_id": 31,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 278,
+      "product_id": 31,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 279,
+      "product_id": 31,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 280,
+      "product_id": 32,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 281,
+      "product_id": 32,
+      "name": "Chip",
+      "value": "Snapdragon 7 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 282,
+      "product_id": 32,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 283,
+      "product_id": 32,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 284,
+      "product_id": 32,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 285,
+      "product_id": 32,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 286,
+      "product_id": 32,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 287,
+      "product_id": 32,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 288,
+      "product_id": 32,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 289,
+      "product_id": 33,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 290,
+      "product_id": 33,
+      "name": "Chip",
+      "value": "A17 Pro",
+      "sort_order": 2
+    },
+    {
+      "id": 291,
+      "product_id": 33,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 292,
+      "product_id": 33,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 293,
+      "product_id": 33,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 294,
+      "product_id": 33,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 295,
+      "product_id": 33,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 296,
+      "product_id": 33,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 297,
+      "product_id": 33,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 298,
+      "product_id": 34,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 299,
+      "product_id": 34,
+      "name": "Chip",
+      "value": "A16 Bionic",
+      "sort_order": 2
+    },
+    {
+      "id": 300,
+      "product_id": 34,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 301,
+      "product_id": 34,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 302,
+      "product_id": 34,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 303,
+      "product_id": 34,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 304,
+      "product_id": 34,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 305,
+      "product_id": 34,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 306,
+      "product_id": 34,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 307,
+      "product_id": 35,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 308,
+      "product_id": 35,
+      "name": "Chip",
+      "value": "A17 Pro",
+      "sort_order": 2
+    },
+    {
+      "id": 309,
+      "product_id": 35,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 310,
+      "product_id": 35,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 311,
+      "product_id": 35,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 312,
+      "product_id": 35,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 313,
+      "product_id": 35,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 314,
+      "product_id": 35,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 315,
+      "product_id": 35,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 316,
+      "product_id": 36,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 317,
+      "product_id": 36,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 318,
+      "product_id": 36,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 319,
+      "product_id": 36,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 320,
+      "product_id": 36,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 321,
+      "product_id": 36,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 322,
+      "product_id": 36,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 323,
+      "product_id": 36,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 324,
+      "product_id": 36,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 325,
+      "product_id": 37,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 326,
+      "product_id": 37,
+      "name": "Chip",
+      "value": "Exynos 1480",
+      "sort_order": 2
+    },
+    {
+      "id": 327,
+      "product_id": 37,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 328,
+      "product_id": 37,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 329,
+      "product_id": 37,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 330,
+      "product_id": 37,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 331,
+      "product_id": 37,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 332,
+      "product_id": 37,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 333,
+      "product_id": 37,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 334,
+      "product_id": 38,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 335,
+      "product_id": 38,
+      "name": "Chip",
+      "value": "Snapdragon 7 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 336,
+      "product_id": 38,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 337,
+      "product_id": 38,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 338,
+      "product_id": 38,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 339,
+      "product_id": 38,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 340,
+      "product_id": 38,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 341,
+      "product_id": 38,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 342,
+      "product_id": 38,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 343,
+      "product_id": 39,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 344,
+      "product_id": 39,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 345,
+      "product_id": 39,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 346,
+      "product_id": 39,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 347,
+      "product_id": 39,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 348,
+      "product_id": 39,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 349,
+      "product_id": 39,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 350,
+      "product_id": 39,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 351,
+      "product_id": 39,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 352,
+      "product_id": 40,
+      "name": "Màn hình",
+      "value": "6.8 inch LTPO OLED",
+      "sort_order": 1
+    },
+    {
+      "id": 353,
+      "product_id": 40,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 354,
+      "product_id": 40,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 355,
+      "product_id": 40,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 356,
+      "product_id": 40,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 357,
+      "product_id": 40,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 358,
+      "product_id": 40,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 359,
+      "product_id": 40,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 360,
+      "product_id": 40,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 361,
+      "product_id": 41,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 362,
+      "product_id": 41,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 363,
+      "product_id": 41,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 364,
+      "product_id": 41,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 365,
+      "product_id": 41,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 366,
+      "product_id": 41,
+      "name": "Camera sau",
+      "value": "48MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 367,
+      "product_id": 41,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 368,
+      "product_id": 41,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 369,
+      "product_id": 41,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 370,
+      "product_id": 42,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 371,
+      "product_id": 42,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 372,
+      "product_id": 42,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 373,
+      "product_id": 42,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 374,
+      "product_id": 42,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 375,
+      "product_id": 42,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 376,
+      "product_id": 42,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 377,
+      "product_id": 42,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 378,
+      "product_id": 42,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 379,
+      "product_id": 43,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 380,
+      "product_id": 43,
+      "name": "Chip",
+      "value": "Snapdragon 7 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 381,
+      "product_id": 43,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 382,
+      "product_id": 43,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 383,
+      "product_id": 43,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 384,
+      "product_id": 43,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 385,
+      "product_id": 43,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 386,
+      "product_id": 43,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 387,
+      "product_id": 43,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 388,
+      "product_id": 44,
+      "name": "Màn hình",
+      "value": "6.78 inch AMOLED 144Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 389,
+      "product_id": 44,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 390,
+      "product_id": 44,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 391,
+      "product_id": 44,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 392,
+      "product_id": 44,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 393,
+      "product_id": 44,
+      "name": "Camera sau",
+      "value": "50MP + 12MP + 10MP",
+      "sort_order": 6
+    },
+    {
+      "id": 394,
+      "product_id": 44,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 395,
+      "product_id": 44,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 396,
+      "product_id": 44,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 397,
+      "product_id": 45,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 398,
+      "product_id": 45,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 399,
+      "product_id": 45,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 400,
+      "product_id": 45,
+      "name": "Bộ nhớ trong",
+      "value": "128GB",
+      "sort_order": 4
+    },
+    {
+      "id": 401,
+      "product_id": 45,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 402,
+      "product_id": 45,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 403,
+      "product_id": 45,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 404,
+      "product_id": 45,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 405,
+      "product_id": 45,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 406,
+      "product_id": 46,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 407,
+      "product_id": 46,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 408,
+      "product_id": 46,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 409,
+      "product_id": 46,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 410,
+      "product_id": 46,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 411,
+      "product_id": 46,
+      "name": "Camera sau",
+      "value": "50MP + 50MP",
+      "sort_order": 6
+    },
+    {
+      "id": 412,
+      "product_id": 46,
+      "name": "Pin",
+      "value": "5000mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 413,
+      "product_id": 46,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 414,
+      "product_id": 46,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6, Bluetooth 5.2",
+      "sort_order": 9
+    },
+    {
+      "id": 415,
+      "product_id": 47,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 416,
+      "product_id": 47,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 417,
+      "product_id": 47,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 418,
+      "product_id": 47,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 419,
+      "product_id": 47,
+      "name": "Camera trước",
+      "value": "16MP",
+      "sort_order": 5
+    },
+    {
+      "id": 420,
+      "product_id": 47,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 421,
+      "product_id": 47,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 422,
+      "product_id": 47,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 423,
+      "product_id": 47,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 424,
+      "product_id": 48,
+      "name": "Màn hình",
+      "value": "6.7 inch AMOLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 425,
+      "product_id": 48,
+      "name": "Chip",
+      "value": "Dimensity 9300",
+      "sort_order": 2
+    },
+    {
+      "id": 426,
+      "product_id": 48,
+      "name": "RAM",
+      "value": "12GB",
+      "sort_order": 3
+    },
+    {
+      "id": 427,
+      "product_id": 48,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 428,
+      "product_id": 48,
+      "name": "Camera trước",
+      "value": "12MP",
+      "sort_order": 5
+    },
+    {
+      "id": 429,
+      "product_id": 48,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 430,
+      "product_id": 48,
+      "name": "Pin",
+      "value": "4700mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 431,
+      "product_id": 48,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 432,
+      "product_id": 48,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    },
+    {
+      "id": 433,
+      "product_id": 49,
+      "name": "Màn hình",
+      "value": "6.55 inch AMOLED",
+      "sort_order": 1
+    },
+    {
+      "id": 434,
+      "product_id": 49,
+      "name": "Chip",
+      "value": "Snapdragon 8 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 435,
+      "product_id": 49,
+      "name": "RAM",
+      "value": "8GB",
+      "sort_order": 3
+    },
+    {
+      "id": 436,
+      "product_id": 49,
+      "name": "Bộ nhớ trong",
+      "value": "256GB",
+      "sort_order": 4
+    },
+    {
+      "id": 437,
+      "product_id": 49,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 438,
+      "product_id": 49,
+      "name": "Camera sau",
+      "value": "108MP + 8MP + 2MP",
+      "sort_order": 6
+    },
+    {
+      "id": 439,
+      "product_id": 49,
+      "name": "Pin",
+      "value": "5500mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 440,
+      "product_id": 49,
+      "name": "Hệ điều hành",
+      "value": "Android 14",
+      "sort_order": 8
+    },
+    {
+      "id": 441,
+      "product_id": 49,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 6E, Bluetooth 5.3",
+      "sort_order": 9
+    },
+    {
+      "id": 442,
+      "product_id": 50,
+      "name": "Màn hình",
+      "value": "6.1 inch OLED 120Hz",
+      "sort_order": 1
+    },
+    {
+      "id": 443,
+      "product_id": 50,
+      "name": "Chip",
+      "value": "Snapdragon 7 Gen 3",
+      "sort_order": 2
+    },
+    {
+      "id": 444,
+      "product_id": 50,
+      "name": "RAM",
+      "value": "16GB",
+      "sort_order": 3
+    },
+    {
+      "id": 445,
+      "product_id": 50,
+      "name": "Bộ nhớ trong",
+      "value": "512GB",
+      "sort_order": 4
+    },
+    {
+      "id": 446,
+      "product_id": 50,
+      "name": "Camera trước",
+      "value": "32MP",
+      "sort_order": 5
+    },
+    {
+      "id": 447,
+      "product_id": 50,
+      "name": "Camera sau",
+      "value": "200MP + 50MP + 12MP",
+      "sort_order": 6
+    },
+    {
+      "id": 448,
+      "product_id": 50,
+      "name": "Pin",
+      "value": "4350mAh",
+      "sort_order": 7
+    },
+    {
+      "id": 449,
+      "product_id": 50,
+      "name": "Hệ điều hành",
+      "value": "Android 15",
+      "sort_order": 8
+    },
+    {
+      "id": 450,
+      "product_id": 50,
+      "name": "Kết nối",
+      "value": "5G, Wi‑Fi 7, Bluetooth 5.4",
+      "sort_order": 9
+    }
+  ],
+  "reviews": [
+    {
+      "id": 1,
+      "product_id": 1,
+      "customer_name": "Khánh Linh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 2,
+      "product_id": 2,
+      "customer_name": "Thanh Vân",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 3,
+      "product_id": 3,
+      "customer_name": "Minh Anh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 4,
+      "product_id": 4,
+      "customer_name": "Minh Anh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 5,
+      "product_id": 5,
+      "customer_name": "Khánh Linh",
+      "rating": 5,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 6,
+      "product_id": 6,
+      "customer_name": "Hải Nam",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 7,
+      "product_id": 7,
+      "customer_name": "Khánh Linh",
+      "rating": 5,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 8,
+      "product_id": 8,
+      "customer_name": "Quốc Bảo",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 9,
+      "product_id": 9,
+      "customer_name": "Khánh Linh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 10,
+      "product_id": 10,
+      "customer_name": "Minh Anh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 11,
+      "product_id": 11,
+      "customer_name": "Hải Nam",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 12,
+      "product_id": 12,
+      "customer_name": "Minh Anh",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 13,
+      "product_id": 13,
+      "customer_name": "Quốc Bảo",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 14,
+      "product_id": 14,
+      "customer_name": "Quốc Bảo",
+      "rating": 4,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    },
+    {
+      "id": 15,
+      "product_id": 15,
+      "customer_name": "Quốc Bảo",
+      "rating": 5,
+      "content": "Máy đẹp, cầm chắc tay, hiệu năng ổn định và giao hàng nhanh."
+    }
+  ],
+  "news": [
+    {
+      "id": 1,
+      "title": "5 tiêu chí chọn smartphone trong năm 2026",
+      "slug": "5tiuchchnsmartphonetrongnm2026",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "5 tiêu chí chọn smartphone trong năm 2026\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+1",
+      "is_featured": 1
+    },
+    {
+      "id": 2,
+      "title": "So sánh nhanh iPhone và Android ở phân khúc cao cấp",
+      "slug": "sosnhnhanhiphonevandroidphnkhccaocp",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "So sánh nhanh iPhone và Android ở phân khúc cao cấp\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+2",
+      "is_featured": 1
+    },
+    {
+      "id": 3,
+      "title": "Những công nghệ camera di động đáng chú ý",
+      "slug": "nhngcngnghcameradingngch",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Những công nghệ camera di động đáng chú ý\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+3",
+      "is_featured": 1
+    },
+    {
+      "id": 4,
+      "title": "Vì sao dung lượng RAM ảnh hưởng trải nghiệm đa nhiệm",
+      "slug": "vsaodunglngramnhhngtringhimanhim",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Vì sao dung lượng RAM ảnh hưởng trải nghiệm đa nhiệm\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+4",
+      "is_featured": 0
+    },
+    {
+      "id": 5,
+      "title": "Có nên mua điện thoại trả góp trong giai đoạn khuyến mãi",
+      "slug": "cnnmuainthoitrgptronggiaionkhuynmi",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Có nên mua điện thoại trả góp trong giai đoạn khuyến mãi\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+5",
+      "is_featured": 0
+    },
+    {
+      "id": 6,
+      "title": "Wi‑Fi 7 và 5G mang lại khác biệt gì cho người dùng",
+      "slug": "wifi7v5gmanglikhcbitgchongidng",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Wi‑Fi 7 và 5G mang lại khác biệt gì cho người dùng\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+6",
+      "is_featured": 0
+    },
+    {
+      "id": 7,
+      "title": "Top xu hướng thiết kế smartphone hiện đại",
+      "slug": "topxuhngthitksmartphonehini",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Top xu hướng thiết kế smartphone hiện đại\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+7",
+      "is_featured": 0
+    },
+    {
+      "id": 8,
+      "title": "LTPO, AMOLED, OLED: nên chọn màn hình nào",
+      "slug": "ltpoamoledolednnchnmnhnhno",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "LTPO, AMOLED, OLED: nên chọn màn hình nào\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+8",
+      "is_featured": 0
+    },
+    {
+      "id": 9,
+      "title": "Pin lớn hay sạc nhanh quan trọng hơn",
+      "slug": "pinlnhayscnhanhquantrnghn",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Pin lớn hay sạc nhanh quan trọng hơn\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+9",
+      "is_featured": 0
+    },
+    {
+      "id": 10,
+      "title": "Hướng dẫn chọn bộ nhớ phù hợp nhu cầu sử dụng",
+      "slug": "hngdnchnbnhphhpnhucusdng",
+      "excerpt": "Tổng hợp góc nhìn thực tế giúp người dùng chọn điện thoại thông minh phù hợp ngân sách và nhu cầu.",
+      "content": "Hướng dẫn chọn bộ nhớ phù hợp nhu cầu sử dụng\\n\\nBài viết phân tích từ góc nhìn người dùng phổ thông lẫn người yêu công nghệ. Nội dung tập trung vào hiệu năng, camera, thời lượng pin, màn hình, mức giá và khả năng giữ giá. Từ đó giúp khách hàng đưa ra quyết định mua sắm chính xác hơn.",
+      "cover_image": "https://placehold.co/1200x700/0f172a/ffffff?text=News+10",
+      "is_featured": 0
+    }
+  ],
+  "banners": [
+    {
+      "id": 1,
+      "title": "Mua flagship chính hãng giá tốt",
+      "subtitle": "Giảm sâu theo biến thể, hỗ trợ trả góp 0%.",
+      "image_url": "https://placehold.co/1600x900/0f172a/ffffff?text=Flagship+Sale",
+      "button_text": "Mua ngay",
+      "button_link": "/products",
+      "is_active": 1,
+      "sort_order": 1
+    },
+    {
+      "id": 2,
+      "title": "Flash Sale điện thoại bán chạy",
+      "subtitle": "Cập nhật ưu đãi mỗi ngày cho dòng máy hot.",
+      "image_url": "https://placehold.co/1600x900/312e81/ffffff?text=Flash+Sale",
+      "button_text": "Xem ưu đãi",
+      "button_link": "/products",
+      "is_active": 1,
+      "sort_order": 2
+    },
+    {
+      "id": 3,
+      "title": "Đổi máy cũ lấy smartphone mới",
+      "subtitle": "Thu cũ đổi mới trợ giá đến 5 triệu.",
+      "image_url": "https://placehold.co/1600x900/1d4ed8/ffffff?text=Trade+In",
+      "button_text": "Tư vấn ngay",
+      "button_link": "/contact",
+      "is_active": 1,
+      "sort_order": 3
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "question": "Website có hỗ trợ trả góp không?",
+      "answer": "Có. Hệ thống hỗ trợ các dòng máy đủ điều kiện trả góp và tư vấn thêm qua hotline.",
+      "sort_order": 1,
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "question": "Có được kiểm tra hàng trước khi nhận không?",
+      "answer": "Khách hàng được kiểm tra tem, model và tình trạng hộp trước khi nhận hàng theo chính sách.",
+      "sort_order": 2,
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "question": "Làm sao để theo dõi đơn hàng?",
+      "answer": "Sau khi đặt hàng, khách sẽ nhận mã đơn dạng ORDxxxxxx để tra cứu trên website.",
+      "sort_order": 3,
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "question": "Giá biến thể bộ nhớ có khác nhau không?",
+      "answer": "Có. Mỗi phiên bản 128GB, 256GB, 512GB sẽ có giá hiển thị riêng.",
+      "sort_order": 4,
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "question": "Website có giao hàng toàn quốc không?",
+      "answer": "Có. Hệ thống hỗ trợ giao hàng toàn quốc và tư vấn thời gian nhận dự kiến.",
+      "sort_order": 5,
+      "is_active": 1
+    }
+  ],
+  "settings": [
+    {
+      "id": 1,
+      "key": "site_name",
+      "value": "SmartTech Store"
+    },
+    {
+      "id": 2,
+      "key": "hero_title",
+      "value": "Sắm smartphone premium, giá tốt mỗi ngày"
+    },
+    {
+      "id": 3,
+      "key": "hero_subtitle",
+      "value": "Chính hãng, trả góp, flash sale và giao nhanh toàn quốc."
+    },
+    {
+      "id": 4,
+      "key": "cta_primary",
+      "value": "Mua ngay"
+    },
+    {
+      "id": 5,
+      "key": "cta_secondary",
+      "value": "Liên hệ tư vấn"
+    },
+    {
+      "id": 6,
+      "key": "hotline",
+      "value": "1900 1234"
+    },
+    {
+      "id": 7,
+      "key": "zalo_url",
+      "value": "https://zalo.me/0123456789"
+    },
+    {
+      "id": 8,
+      "key": "messenger_url",
+      "value": "https://m.me/yourpage"
+    },
+    {
+      "id": 9,
+      "key": "section_featured_title",
+      "value": "Sản phẩm nổi bật"
+    },
+    {
+      "id": 10,
+      "key": "section_news_title",
+      "value": "Tin tức công nghệ"
+    }
+  ]
+}

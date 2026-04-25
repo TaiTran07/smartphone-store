@@ -1,0 +1,43 @@
+{% extends 'base.html' %}
+{% block title %} - Giỏ hàng{% endblock %}
+{% block content %}
+<section class="container-px py-10">
+  <h1 class="text-4xl font-black">Giỏ hàng</h1>
+  {% if items %}
+  <div class="mt-8 grid gap-8 lg:grid-cols-[1.2fr_.8fr]">
+    <div class="space-y-4">
+      {% for item in items %}
+      <div class="rounded-[2rem] bg-white p-5 shadow-soft">
+        <div class="flex flex-col gap-4 md:flex-row">
+          <img src="{{ item.image }}" class="h-32 w-32 rounded-[1.25rem] object-cover">
+          <div class="flex-1">
+            <a href="{{ url_for('main.product_detail', slug=item.product_slug) }}" class="text-xl font-bold">{{ item.product_name }}</a>
+            <p class="mt-2 text-sm text-slate-500">{{ item.variant_text }}</p>
+            <p class="mt-3 text-lg font-bold text-indigo-600">{{ item.unit_price|currency }}</p>
+          </div>
+          <form action="{{ url_for('main.update_cart') }}" method="post" class="flex items-center gap-3">
+            <input type="hidden" name="variant_id" value="{{ item.variant_id }}">
+            <input type="number" name="quantity" min="1" value="{{ item.quantity }}" class="w-24 rounded-xl border border-slate-300 px-4 py-3">
+            <button class="rounded-xl border border-slate-300 px-4 py-3 font-semibold">Cập nhật</button>
+            <a href="{{ url_for('main.remove_cart_item', variant_id=item.variant_id) }}" class="rounded-xl bg-rose-50 px-4 py-3 font-semibold text-rose-600">Xoá</a>
+          </form>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="rounded-[2rem] bg-white p-6 shadow-soft h-fit">
+      <h2 class="text-2xl font-black">Tóm tắt đơn hàng</h2>
+      <div class="mt-5 flex justify-between text-slate-600"><span>Tạm tính</span><span>{{ total|currency }}</span></div>
+      <div class="mt-3 flex justify-between text-slate-600"><span>Phí vận chuyển</span><span>Miễn phí</span></div>
+      <div class="mt-4 border-t pt-4 text-xl font-black flex justify-between"><span>Tổng</span><span>{{ total|currency }}</span></div>
+      <a href="{{ url_for('main.checkout') }}" class="mt-6 block rounded-xl bg-slate-950 px-5 py-4 text-center font-semibold text-white">Tiến hành thanh toán</a>
+    </div>
+  </div>
+  {% else %}
+  <div class="mt-8 rounded-[2rem] bg-white p-10 text-center shadow-soft">
+    <p class="text-slate-500">Chưa có sản phẩm nào trong giỏ.</p>
+    <a href="{{ url_for('main.products') }}" class="mt-5 inline-block rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Mua sắm ngay</a>
+  </div>
+  {% endif %}
+</section>
+{% endblock %}

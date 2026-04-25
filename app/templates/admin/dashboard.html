@@ -1,0 +1,56 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-4xl font-black">Dashboard quản trị</h1>
+<div class="mt-8 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
+  <div class="rounded-[1.75rem] bg-white p-6 shadow-soft"><p class="text-sm text-slate-500">Tổng sản phẩm</p><p class="mt-2 text-3xl font-black">{{ total_products }}</p></div>
+  <div class="rounded-[1.75rem] bg-white p-6 shadow-soft"><p class="text-sm text-slate-500">Tổng đơn hàng</p><p class="mt-2 text-3xl font-black">{{ total_orders }}</p></div>
+  <div class="rounded-[1.75rem] bg-white p-6 shadow-soft"><p class="text-sm text-slate-500">Tổng khách hàng</p><p class="mt-2 text-3xl font-black">{{ total_customers }}</p></div>
+  <div class="rounded-[1.75rem] bg-white p-6 shadow-soft"><p class="text-sm text-slate-500">Tổng doanh thu</p><p class="mt-2 text-3xl font-black">{{ total_revenue|currency }}</p></div>
+</div>
+<div class="mt-8 grid gap-8 xl:grid-cols-[1.2fr_.8fr]">
+  <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+    <h2 class="text-2xl font-black">Doanh thu 7 ngày gần nhất</h2>
+    <div class="mt-6 h-80">
+      <canvas id="revenueChart"></canvas>
+    </div>
+  </div>
+  <div class="rounded-[2rem] bg-white p-6 shadow-soft">
+    <h2 class="text-2xl font-black">Đơn hàng mới</h2>
+    <div class="mt-5 space-y-4">
+      {% for item in recent_orders %}
+      <div class="rounded-2xl bg-slate-50 p-4">
+        <div class="flex items-center justify-between"><p class="font-semibold">{{ item.order_code }}</p><p class="text-sm text-slate-500">{{ item.total_amount|currency }}</p></div>
+        <p class="mt-2 text-sm text-slate-500">{{ item.customer_name }} - {{ item.status|order_status_text }}</p>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+{% endblock %}
+{% block extra_js %}
+<script>
+  window.addEventListener('load', function () {
+    const ctx = document.getElementById('revenueChart');
+    if (!ctx || typeof window.Chart === 'undefined') return;
+
+    new window.Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: {{ labels|tojson }},
+        datasets: [{
+          label: 'Doanh thu',
+          data: {{ revenues|tojson }},
+          tension: 0.35,
+          fill: false,
+          borderWidth: 3
+        }]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: { legend: { display: true } }
+      }
+    });
+  });
+</script>
+{% endblock %}

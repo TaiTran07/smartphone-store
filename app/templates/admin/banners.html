@@ -1,0 +1,17 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<div class="flex items-center justify-between">
+  <h1 class="text-3xl font-black">Banner homepage</h1>
+  <a href="{{ url_for('admin.banner_create') }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Thêm banner</a>
+</div>
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-white shadow-soft">
+  <table class="min-w-full text-sm">
+    <thead class="bg-slate-50"><tr><th class="px-5 py-4 text-left">Tiêu đề</th><th class="px-5 py-4 text-left">Sắp xếp</th><th class="px-5 py-4 text-left">Hiển thị</th><th class="px-5 py-4">Thao tác</th></tr></thead>
+    <tbody>
+    {% for item in items %}
+      <tr class="border-t"><td class="px-5 py-4">{{ item.title }}</td><td class="px-5 py-4">{{ item.sort_order }}</td><td class="px-5 py-4">{{ 'Có' if item.is_active else 'Không' }}</td><td class="px-5 py-4 text-center"><a class="text-indigo-600" href="{{ url_for('admin.banner_edit', item_id=item.id) }}">Sửa</a> • <a class="text-rose-600" href="{{ url_for('admin.banner_delete', item_id=item.id) }}">Xoá</a></td></tr>
+    {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

@@ -1,0 +1,197 @@
+{% extends 'base.html' %}
+{% block title %} - Đăng ký{% endblock %}
+
+{% block content %}
+<section class="container-px py-16">
+  <div class="mx-auto max-w-2xl rounded-[2rem] bg-white p-8 shadow-soft">
+    <h1 class="text-3xl font-black">Đăng ký tài khoản</h1>
+
+    <form method="post" class="mt-8 grid gap-5 md:grid-cols-2">
+      {{ form.hidden_tag() }}
+
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Họ và tên</label>
+        {{ form.full_name(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Email</label>
+        {{ form.email(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Số điện thoại</label>
+        {{ form.phone(class="w-full rounded-xl border border-slate-300 px-4 py-3") }}
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Mật khẩu</label>
+        <div class="relative">
+          {{ form.password(
+            id="password",
+            class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 pr-12 outline-none focus:border-brand-500",
+            placeholder="Nhập mật khẩu mạnh"
+          ) }}
+          <button
+            type="button"
+            id="togglePassword"
+            class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-700"
+            aria-label="Hiện hoặc ẩn mật khẩu"
+          >
+            <span id="togglePasswordIcon">👁️</span>
+          </button>
+        </div>
+
+        <div class="mt-3 rounded-xl bg-slate-50 p-3 text-sm">
+          <p class="mb-2 font-semibold text-slate-700">Mật khẩu mạnh nên có:</p>
+          <ul class="space-y-1">
+            <li id="rule-length" class="text-slate-500">• Tối thiểu 8 ký tự</li>
+            <li id="rule-lower" class="text-slate-500">• Ít nhất 1 chữ thường</li>
+            <li id="rule-upper" class="text-slate-500">• Ít nhất 1 chữ hoa</li>
+            <li id="rule-number" class="text-slate-500">• Ít nhất 1 chữ số</li>
+            <li id="rule-special" class="text-slate-500">• Ít nhất 1 ký tự đặc biệt</li>
+          </ul>
+          <p id="passwordStrengthText" class="mt-2 font-semibold text-slate-500">Độ mạnh: Chưa nhập</p>
+        </div>
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Xác nhận mật khẩu</label>
+        <div class="relative">
+          {{ form.confirm_password(
+            id="confirm_password",
+            class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 pr-12 outline-none focus:border-brand-500",
+            placeholder="Nhập lại mật khẩu"
+          ) }}
+          <button
+            type="button"
+            id="toggleConfirmPassword"
+            class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-500 hover:text-slate-700"
+            aria-label="Hiện hoặc ẩn mật khẩu xác nhận"
+          >
+            <span id="toggleConfirmPasswordIcon">👁️</span>
+          </button>
+        </div>
+        <p id="confirmPasswordText" class="mt-2 text-sm text-slate-500">Nhập lại mật khẩu để xác nhận</p>
+      </div>
+
+      <div class="md:col-span-2">
+        <button class="w-full rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">
+          Tạo tài khoản
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const passwordInput = document.getElementById("password");
+    const confirmInput = document.getElementById("confirm_password");
+
+    const togglePassword = document.getElementById("togglePassword");
+    const toggleConfirmPassword = document.getElementById("toggleConfirmPassword");
+    const togglePasswordIcon = document.getElementById("togglePasswordIcon");
+    const toggleConfirmPasswordIcon = document.getElementById("toggleConfirmPasswordIcon");
+
+    const ruleLength = document.getElementById("rule-length");
+    const ruleLower = document.getElementById("rule-lower");
+    const ruleUpper = document.getElementById("rule-upper");
+    const ruleNumber = document.getElementById("rule-number");
+    const ruleSpecial = document.getElementById("rule-special");
+
+    const strengthText = document.getElementById("passwordStrengthText");
+    const confirmText = document.getElementById("confirmPasswordText");
+
+    function setRuleState(el, ok) {
+      const text = el.textContent.replace(/^[•✔]\s*/, "");
+      el.textContent = (ok ? "✔ " : "• ") + text;
+      el.className = ok ? "text-emerald-600 font-medium" : "text-slate-500";
+    }
+
+    function checkStrength(value) {
+      const hasLength = value.length >= 8;
+      const hasLower = /[a-z]/.test(value);
+      const hasUpper = /[A-Z]/.test(value);
+      const hasNumber = /[0-9]/.test(value);
+      const hasSpecial = /[^A-Za-z0-9]/.test(value);
+
+      setRuleState(ruleLength, hasLength);
+      setRuleState(ruleLower, hasLower);
+      setRuleState(ruleUpper, hasUpper);
+      setRuleState(ruleNumber, hasNumber);
+      setRuleState(ruleSpecial, hasSpecial);
+
+      const passed = [hasLength, hasLower, hasUpper, hasNumber, hasSpecial].filter(Boolean).length;
+
+      if (!value) {
+        strengthText.textContent = "Độ mạnh: Chưa nhập";
+        strengthText.className = "mt-2 font-semibold text-slate-500";
+      } else if (passed <= 2) {
+        strengthText.textContent = "Độ mạnh: Yếu";
+        strengthText.className = "mt-2 font-semibold text-rose-600";
+      } else if (passed <= 4) {
+        strengthText.textContent = "Độ mạnh: Trung bình";
+        strengthText.className = "mt-2 font-semibold text-amber-600";
+      } else {
+        strengthText.textContent = "Độ mạnh: Mạnh";
+        strengthText.className = "mt-2 font-semibold text-emerald-600";
+      }
+    }
+
+    function checkConfirm() {
+      const password = passwordInput.value;
+      const confirm = confirmInput.value;
+
+      if (!confirm) {
+        confirmText.textContent = "Nhập lại mật khẩu để xác nhận";
+        confirmText.className = "mt-2 text-sm text-slate-500";
+        return;
+      }
+
+      if (password === confirm) {
+        confirmText.textContent = "Mật khẩu xác nhận khớp";
+        confirmText.className = "mt-2 text-sm text-emerald-600 font-medium";
+      } else {
+        confirmText.textContent = "Mật khẩu xác nhận chưa khớp";
+        confirmText.className = "mt-2 text-sm text-rose-600 font-medium";
+      }
+    }
+
+    function toggleField(input, icon) {
+      if (input.type === "password") {
+        input.type = "text";
+        icon.textContent = "🙈";
+      } else {
+        input.type = "password";
+        icon.textContent = "👁️";
+      }
+    }
+
+    if (passwordInput) {
+      passwordInput.addEventListener("input", function () {
+        checkStrength(passwordInput.value);
+        checkConfirm();
+      });
+    }
+
+    if (confirmInput) {
+      confirmInput.addEventListener("input", checkConfirm);
+    }
+
+    if (togglePassword) {
+      togglePassword.addEventListener("click", function () {
+        toggleField(passwordInput, togglePasswordIcon);
+      });
+    }
+
+    if (toggleConfirmPassword) {
+      toggleConfirmPassword.addEventListener("click", function () {
+        toggleField(confirmInput, toggleConfirmPasswordIcon);
+      });
+    }
+  });
+</script>
+{% endblock %}

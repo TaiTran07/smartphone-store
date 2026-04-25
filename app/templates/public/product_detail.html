@@ -1,0 +1,300 @@
+{% extends 'base.html' %}
+{% block title %} - {{ product.name }}{% endblock %}
+
+{% block content %}
+<script type="application/json" id="product-variants-data">{{ variant_payload|default([], true)|tojson }}</script>
+<script type="application/json" id="product-gallery-data">{{ gallery|default([], true)|tojson }}</script>
+<script type="application/json" id="product-meta-data">{{ {'original_price': (product.original_price or product.base_price or 0)}|tojson }}</script>
+
+<section class="container-px py-8 lg:py-10" x-data="productDetailPage()">
+  <div class="mb-6 flex flex-wrap items-center gap-2 text-sm text-slate-500">
+    <a href="{{ url_for('main.home') }}" class="hover:text-brand-600">Trang chủ</a>
+    <span>/</span>
+    <a href="{{ url_for('main.products') }}" class="hover:text-brand-600">Sản phẩm</a>
+    <span>/</span>
+    <span class="font-semibold text-slate-900">{{ product.name }}</span>
+  </div>
+
+  <div class="grid gap-6 xl:grid-cols-[minmax(0,1.05fr)_minmax(0,.95fr)]">
+    <div class="space-y-5">
+      <div class="fpt-card overflow-hidden p-5 sm:p-6">
+        <div class="grid gap-6 lg:grid-cols-[96px_minmax(0,1fr)]">
+          <div class="order-2 flex gap-3 overflow-auto lg:order-1 lg:max-h-[560px] lg:flex-col">
+            <template x-for="(img, index) in gallery" :key="index">
+              <button type="button" @click="mainImage = img" class="shrink-0 rounded-2xl border p-2 transition" :class="mainImage === img ? 'border-brand-500 ring-2 ring-rose-100' : 'border-slate-200 bg-white'">
+                <div class="flex h-20 w-20 items-center justify-center rounded-xl bg-slate-50 p-2">
+                  <img :src="img" alt="{{ product.name }}" class="max-h-full w-full object-contain" @error="handleThumbError($event, index)">
+                </div>
+              </button>
+            </template>
+          </div>
+
+          <div class="order-1 overflow-hidden rounded-[1.75rem] border border-slate-100 bg-gradient-to-b from-white to-slate-50 lg:order-2">
+            <div class="relative flex h-[420px] items-center justify-center p-6 sm:h-[520px]">
+              <div class="absolute left-4 top-4 flex flex-wrap gap-2">
+                {% if product.supports_installment %}<span class="rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-700">Trả góp 0%</span>{% endif %}
+                {% if product.is_best_seller %}<span class="rounded-full bg-amber-100 px-3 py-1 text-xs font-bold text-amber-700">Bán chạy</span>{% endif %}
+                {% if product.is_new_launch %}<span class="rounded-full bg-sky-100 px-3 py-1 text-xs font-bold text-sky-700">Mới</span>{% endif %}
+              </div>
+              <img :src="mainImage" alt="{{ product.name }}" class="max-h-full w-full object-contain transition duration-300 hover:scale-[1.03]" @error="handleMainImageError($event)">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fpt-card p-5 sm:p-6">
+        <div class="flex flex-wrap gap-3">
+          <template x-for="spec in quickSpecs" :key="spec">
+            <div class="min-w-[180px] rounded-2xl bg-slate-50 px-4 py-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.18em] text-slate-400">Thông số nổi bật</p>
+              <p class="mt-2 font-bold text-slate-800" x-text="spec"></p>
+            </div>
+          </template>
+        </div>
+      </div>
+    </div>
+
+    <div class="space-y-5">
+      <div class="fpt-card p-6 sm:p-7">
+        <div class="mb-3 flex flex-wrap items-center gap-2 text-sm">
+          <span class="rounded-full bg-rose-50 px-3 py-1 font-bold text-brand-600">{{ product.brand.name }}</span>
+          <span class="rounded-full bg-amber-50 px-3 py-1 font-bold text-amber-700">{{ product.average_rating }}★ / {{ product.review_count }} đánh giá</span>
+          <span class="rounded-full bg-slate-100 px-3 py-1 font-bold text-slate-700">Tồn kho: {{ product.total_stock }}</span>
+        </div>
+
+        <h1 class="text-3xl font-black leading-tight text-slate-900 lg:text-4xl">{{ product.name }}</h1>
+        <p class="mt-3 text-base leading-7 text-slate-500">{{ product.short_description }}</p>
+
+        <div class="mt-6 rounded-[1.75rem] border border-rose-100 bg-gradient-to-r from-rose-50 via-white to-white p-5">
+          <p class="text-sm font-bold uppercase tracking-[0.22em] text-brand-500">Giá đang chọn</p>
+          <div class="mt-3 flex flex-wrap items-end gap-4">
+            <p class="text-4xl font-black leading-none text-brand-600" x-text="currency(selected.price)"></p>
+            <template x-if="originalPrice > selected.price">
+              <p class="text-lg text-slate-400 line-through" x-text="currency(originalPrice)"></p>
+            </template>
+          </div>
+          <p class="mt-2 text-sm text-slate-500">Giá thay đổi theo màu sắc và dung lượng bạn chọn ở bên dưới.</p>
+        </div>
+
+        <form action="{{ url_for('main.add_to_cart') }}" method="post" class="mt-6 space-y-6">
+          <input type="hidden" name="variant_id" :value="selected.id">
+
+          <div>
+            <label class="mb-3 block text-sm font-black uppercase tracking-[0.18em] text-slate-500">Chọn màu sắc</label>
+            <div class="grid grid-cols-2 gap-3 sm:grid-cols-3">
+              <template x-for="color in colors" :key="color">
+                <button type="button" @click="selectColor(color)" class="rounded-2xl border px-4 py-3 text-left transition" :class="selected.color === color ? 'border-brand-500 bg-rose-50 shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300'">
+                  <p class="font-bold text-slate-900" x-text="color"></p>
+                  <p class="mt-1 text-sm text-slate-500">Nhiều tùy chọn dung lượng</p>
+                </button>
+              </template>
+            </div>
+          </div>
+
+          <div>
+            <label class="mb-3 block text-sm font-black uppercase tracking-[0.18em] text-slate-500">Chọn dung lượng</label>
+            <div class="grid gap-3">
+              <template x-for="variant in filteredVariants" :key="variant.id">
+                <button type="button" @click="selectVariant(variant.id)" class="flex items-center justify-between rounded-2xl border px-4 py-4 text-left transition" :class="selected.id === variant.id ? 'border-brand-500 bg-rose-50 shadow-sm' : 'border-slate-200 bg-white hover:border-slate-300'">
+                  <div>
+                    <p class="font-bold text-slate-900"><span x-text="variant.storage"></span> / <span x-text="variant.color"></span></p>
+                    <p class="mt-1 text-sm text-slate-500">Tồn kho: <span x-text="variant.stock_qty"></span> • SKU: <span x-text="variant.sku"></span></p>
+                  </div>
+                  <div class="text-right">
+                    <p class="font-black text-brand-600" x-text="currency(variant.price)"></p>
+                    <span class="mt-2 inline-block rounded-full bg-slate-100 px-3 py-1 text-xs font-bold text-slate-700" x-show="selected.id === variant.id">Đang chọn</span>
+                  </div>
+                </button>
+              </template>
+            </div>
+          </div>
+
+          <div class="grid gap-4 lg:grid-cols-[104px_minmax(0,1fr)_minmax(0,1fr)]">
+            <input type="number" name="quantity" min="1" value="1" class="rounded-2xl border border-slate-300 bg-white px-4 py-4 outline-none focus:border-brand-500">
+            <button name="buy_now" value="0" class="rounded-2xl bg-slate-900 px-5 py-4 font-bold text-white transition hover:bg-slate-800">Thêm vào giỏ</button>
+            <button name="buy_now" value="1" class="rounded-2xl btn-blue px-5 py-4 font-bold text-white transition hover:opacity-90">Mua ngay</button>
+          </div>
+        </form>
+
+        <div class="mt-6 grid gap-4 md:grid-cols-3">
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400">Cam kết</p><p class="mt-2 font-semibold text-slate-800">Hàng chính hãng, kích hoạt bảo hành điện tử.</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400">Giao hàng</p><p class="mt-2 font-semibold text-slate-800">Giao nhanh nội thành, hỗ trợ kiểm tra trước khi nhận.</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-xs font-bold uppercase tracking-[0.2em] text-slate-400">Thanh toán</p><p class="mt-2 font-semibold text-slate-800">COD, chuyển khoản, MoMo Demo và ZaloPay Demo.</p></div>
+        </div>
+      </div>
+
+      <div class="fpt-card p-6">
+        <h2 class="text-xl font-black text-slate-900">Thông số nhanh</h2>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">Màn hình</p><p class="mt-1 font-bold text-slate-800">{{ product.screen }}</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">Chip</p><p class="mt-1 font-bold text-slate-800">{{ product.chip }}</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">RAM</p><p class="mt-1 font-bold text-slate-800">{{ product.ram }}</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">Bộ nhớ trong</p><p class="mt-1 font-bold text-slate-800">{{ product.storage }}</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">Camera sau</p><p class="mt-1 font-bold text-slate-800">{{ product.rear_camera }}</p></div>
+          <div class="rounded-2xl bg-slate-50 p-4"><p class="text-sm text-slate-500">Pin</p><p class="mt-1 font-bold text-slate-800">{{ product.battery }}</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-8 grid gap-6 xl:grid-cols-[minmax(0,1.1fr)_380px]">
+    <div class="space-y-6">
+      <div class="fpt-card p-6 sm:p-8">
+        <h2 class="text-2xl font-black text-slate-900">Mô tả chi tiết sản phẩm</h2>
+        <p class="mt-5 whitespace-pre-line leading-8 text-slate-600">{{ product.description }}</p>
+      </div>
+
+      <div class="fpt-card p-6 sm:p-8">
+        <div class="flex items-center justify-between gap-4">
+          <h2 class="text-2xl font-black text-slate-900">Thông số kỹ thuật đầy đủ</h2>
+          <span class="rounded-full bg-slate-100 px-4 py-2 text-sm font-bold text-slate-700">{{ product.specs|length }} mục</span>
+        </div>
+        <div class="mt-5 overflow-hidden rounded-[1.5rem] border border-slate-100">
+          <div class="divide-y divide-slate-100">
+            {% for spec in product.specs %}
+            <div class="grid gap-2 bg-white px-5 py-4 md:grid-cols-[220px_minmax(0,1fr)]">
+              <div class="font-semibold text-slate-500">{{ spec.name }}</div>
+              <div class="font-semibold text-slate-900">{{ spec.value }}</div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+
+      <div class="fpt-card p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4">
+          <h2 class="text-2xl font-black text-slate-900">Đánh giá khách hàng</h2>
+          <div class="rounded-full bg-amber-50 px-4 py-2 text-sm font-bold text-amber-700">{{ product.average_rating }} / 5 • {{ product.review_count }} đánh giá</div>
+        </div>
+
+        <div class="mt-6 space-y-4">
+          {% for review in product.reviews %}
+          <div class="rounded-[1.5rem] border border-slate-200 bg-slate-50 p-5">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <p class="font-black text-slate-900">{{ review.customer_name }}</p>
+                <p class="text-sm text-slate-500">{{ review.created_at.strftime('%d/%m/%Y') if review.created_at else '' }}</p>
+              </div>
+              <div class="text-amber-500">{{ "★" * review.rating }}</div>
+            </div>
+            <p class="mt-3 leading-7 text-slate-600">{{ review.content }}</p>
+          </div>
+          {% else %}
+          <p class="text-slate-500">Chưa có đánh giá nào. Hãy là người đánh giá đầu tiên.</p>
+          {% endfor %}
+        </div>
+
+        <form method="post" class="mt-8 grid gap-4 md:grid-cols-2">
+          {{ review_form.hidden_tag() }}
+          <div><label class="mb-2 block text-sm font-bold text-slate-900">Tên hiển thị</label>{{ review_form.customer_name(class="w-full rounded-2xl border border-slate-300 px-4 py-3") }}</div>
+          <div><label class="mb-2 block text-sm font-bold text-slate-900">Số sao (1-5)</label>{{ review_form.rating(class="w-full rounded-2xl border border-slate-300 px-4 py-3", min="1", max="5", value="5") }}</div>
+          <div class="md:col-span-2"><label class="mb-2 block text-sm font-bold text-slate-900">Nhận xét</label>{{ review_form.content(class="h-28 w-full rounded-2xl border border-slate-300 px-4 py-3") }}</div>
+          <div class="md:col-span-2"><button class="rounded-2xl bg-brand-600 px-5 py-3 font-bold text-white transition hover:bg-brand-500">Gửi đánh giá</button></div>
+        </form>
+      </div>
+    </div>
+
+    <aside class="space-y-6">
+      <div class="fpt-card p-6">
+        <h2 class="text-xl font-black text-slate-900">So sánh nhanh</h2>
+        <div class="mt-4 space-y-3">
+          <div class="rounded-2xl bg-slate-50 p-4">Camera sau: <span class="font-bold text-slate-800">{{ product.rear_camera }}</span></div>
+          <div class="rounded-2xl bg-slate-50 p-4">Camera trước: <span class="font-bold text-slate-800">{{ product.front_camera }}</span></div>
+          <div class="rounded-2xl bg-slate-50 p-4">Pin: <span class="font-bold text-slate-800">{{ product.battery }}</span></div>
+          <div class="rounded-2xl bg-slate-50 p-4">Hệ điều hành: <span class="font-bold text-slate-800">{{ product.os }}</span></div>
+          <div class="rounded-2xl bg-slate-50 p-4">Kết nối: <span class="font-bold text-slate-800">{{ product.connectivity }}</span></div>
+        </div>
+      </div>
+
+      <div class="fpt-card p-6">
+        <div class="mb-4 flex items-center justify-between gap-3">
+          <h2 class="text-xl font-black text-slate-900">Sản phẩm liên quan</h2>
+          <a href="{{ url_for('main.products', brand=product.brand.slug) }}" class="text-sm font-bold text-brand-600">Xem thêm</a>
+        </div>
+        <div class="space-y-4">
+          {% for item in related %}
+          <a href="{{ url_for('main.product_detail', slug=item.slug) }}" class="flex gap-4 rounded-[1.5rem] border border-slate-200 bg-white p-3 transition hover:border-brand-200 hover:shadow-card">
+            <div class="flex h-24 w-24 shrink-0 items-center justify-center rounded-2xl bg-slate-50 p-2">
+              <img src="{{ item.main_image }}" alt="{{ item.name }}" class="max-h-full w-full object-contain">
+            </div>
+            <div class="min-w-0">
+              <p class="line-clamp-2 font-black text-slate-900">{{ item.name }}</p>
+              <p class="mt-2 font-black text-brand-600">{{ item.display_price|currency }}</p>
+              {% if item.original_price and item.original_price > item.display_price %}
+                <p class="text-sm text-slate-400 line-through">{{ item.original_price|currency }}</p>
+              {% endif %}
+            </div>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+    </aside>
+  </div>
+</section>
+{% endblock %}
+
+{% block extra_js %}
+<script>
+  function productDetailPage() {
+    const variantsNode = document.getElementById('product-variants-data');
+    const galleryNode = document.getElementById('product-gallery-data');
+    const metaNode = document.getElementById('product-meta-data');
+
+    let variants = [];
+    let gallery = [];
+    let meta = { original_price: 0 };
+
+    try { variants = JSON.parse(variantsNode?.textContent || '[]'); } catch (e) { variants = []; }
+    try { gallery = JSON.parse(galleryNode?.textContent || '[]'); } catch (e) { gallery = []; }
+    try { meta = JSON.parse(metaNode?.textContent || '{"original_price":0}'); } catch (e) { meta = { original_price: 0 }; }
+
+    const first = variants.length ? variants[0] : { id: '', color: '', storage: '', price: 0, stock_qty: 0, sku: '' };
+    const safeGallery = gallery.length ? gallery : ['https://placehold.co/800x800/f8fafc/0f172a?text=Khong+co+anh'];
+
+    return {
+      gallery: safeGallery,
+      mainImage: safeGallery[0],
+      originalPrice: meta.original_price || 0,
+      variants: variants,
+      colors: [...new Set(variants.map(item => item.color).filter(Boolean))],
+      selected: first,
+      quickSpecs: [
+        '{{ product.screen|default("Đang cập nhật")|e }}',
+        '{{ product.chip|default("Đang cập nhật")|e }}',
+        '{{ product.rear_camera|default("Đang cập nhật")|e }}'
+      ],
+      get filteredVariants() {
+        if (!this.selected.color) return this.variants;
+        return this.variants.filter(item => item.color === this.selected.color);
+      },
+      selectColor(color) {
+        const target = this.variants.find(item => item.color === color);
+        if (target) this.selected = target;
+      },
+      selectVariant(id) {
+        const target = this.variants.find(item => String(item.id) === String(id));
+        if (target) this.selected = target;
+      },
+      handleMainImageError(event) {
+        const current = this.mainImage;
+        const next = this.gallery.find(url => url && url !== current);
+        if (next) {
+          this.mainImage = next;
+          return;
+        }
+        event.target.src = 'https://placehold.co/800x800/f8fafc/0f172a?text=Khong+co+anh';
+      },
+      handleThumbError(event, index) {
+        event.target.src = 'https://placehold.co/200x200/f8fafc/0f172a?text=Anh';
+        if (this.gallery[index] === this.mainImage && this.gallery.length > 1) {
+          const next = this.gallery.find((url, i) => i !== index && url);
+          if (next) this.mainImage = next;
+        }
+      },
+      currency(value) {
+        return new Intl.NumberFormat('vi-VN').format(value || 0) + ' đ';
+      }
+    };
+  }
+</script>
+{% endblock %}

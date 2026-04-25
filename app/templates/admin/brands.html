@@ -1,0 +1,17 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<div class="flex items-center justify-between">
+  <h1 class="text-3xl font-black">Quản lý hãng</h1>
+  <a href="{{ url_for('admin.brand_create') }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Thêm hãng</a>
+</div>
+<div class="mt-6 overflow-hidden rounded-[2rem] bg-white shadow-soft">
+  <table class="min-w-full text-sm">
+    <thead class="bg-slate-50"><tr><th class="px-5 py-4 text-left">Tên</th><th class="px-5 py-4 text-left">Slug</th><th class="px-5 py-4">Thao tác</th></tr></thead>
+    <tbody>
+      {% for item in items %}
+      <tr class="border-t"><td class="px-5 py-4">{{ item.name }}</td><td class="px-5 py-4">{{ item.slug }}</td><td class="px-5 py-4 text-center"><a class="text-indigo-600" href="{{ url_for('admin.brand_edit', item_id=item.id) }}">Sửa</a> • <a class="text-rose-600" href="{{ url_for('admin.brand_delete', item_id=item.id) }}">Xoá</a></td></tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

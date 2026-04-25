@@ -1,0 +1,56 @@
+{% extends 'base.html' %}
+{% block title %} - Thanh toán đơn hàng{% endblock %}
+{% block content %}
+<section class="container-px py-12">
+  <div class="mx-auto max-w-5xl rounded-[2rem] bg-white p-8 shadow-soft">
+    <div class="flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
+      <div>
+        <p class="text-sm uppercase tracking-[0.3em] text-rose-500">Thanh toán đơn hàng</p>
+        <h1 class="mt-2 text-3xl font-black">{{ order.order_code }}</h1>
+        <p class="mt-2 text-slate-600">Phương thức: <strong>{{ order.payment_method|payment_method_text }}</strong> • Tổng tiền: <strong>{{ order.total_amount|currency }}</strong></p>
+      </div>
+      <div class="rounded-2xl bg-slate-50 px-5 py-4 text-right">
+        <p class="text-sm text-slate-500">Trạng thái thanh toán</p>
+        <p class="mt-1 text-xl font-black">{{ order.payment_status|payment_status_text }}</p>
+      </div>
+    </div>
+
+    {% if transaction and transaction.note %}
+    <div class="mt-6 rounded-2xl border border-slate-200 bg-slate-50 p-4 text-sm text-slate-600">{{ transaction.note }}</div>
+    {% endif %}
+
+    {% if order.payment_method == 'bank' %}
+      <div class="mt-8 flex flex-wrap gap-4">
+        <a href="{{ url_for('main.payment_bank', order_code=order.order_code) }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Xem thông tin chuyển khoản</a>
+        <a href="{{ url_for('main.track_order', order_code=order.order_code) }}" class="rounded-xl border border-slate-300 px-5 py-3 font-semibold text-slate-700">Theo dõi đơn hàng</a>
+      </div>
+    {% elif order.payment_method == 'momo' %}
+      <div class="mt-8 rounded-[2rem] border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-2xl font-black">Thanh toán với MoMo</h2>
+        <p class="mt-3 text-slate-600">Trang demo sẽ hiện mã quét QR và nút xác nhận thanh toán hoàn tất.</p>
+        <div class="mt-6 flex flex-wrap gap-4">
+          <a href="{{ url_for('main.payment_momo_initiate', order_code=order.order_code) }}" class="rounded-xl bg-rose-600 px-5 py-3 font-semibold text-white">Mở MoMo Demo</a>
+          <a href="{{ url_for('main.track_order', order_code=order.order_code) }}" class="rounded-xl border border-slate-300 px-5 py-3 font-semibold text-slate-700">Theo dõi đơn hàng</a>
+        </div>
+      </div>
+    {% elif order.payment_method == 'zalopay' %}
+      <div class="mt-8 rounded-[2rem] border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-2xl font-black">Thanh toán với ZaloPay</h2>
+        <p class="mt-3 text-slate-600">Trang demo sẽ hiện mã quét QR và nút xác nhận thanh toán hoàn tất.</p>
+        <div class="mt-6 flex flex-wrap gap-4">
+          <a href="{{ url_for('main.payment_zalopay_initiate', order_code=order.order_code) }}" class="rounded-xl bg-sky-600 px-5 py-3 font-semibold text-white">Mở ZaloPay Demo</a>
+          <a href="{{ url_for('main.track_order', order_code=order.order_code) }}" class="rounded-xl border border-slate-300 px-5 py-3 font-semibold text-slate-700">Theo dõi đơn hàng</a>
+        </div>
+      </div>
+    {% else %}
+      <div class="mt-8 rounded-[2rem] border border-slate-200 bg-slate-50 p-6">
+        <h2 class="text-2xl font-black">Thanh toán khi nhận hàng</h2>
+        <p class="mt-3 text-slate-600">Bạn thanh toán trực tiếp cho nhân viên giao hàng khi nhận máy.</p>
+        <div class="mt-6">
+          <a href="{{ url_for('main.track_order', order_code=order.order_code) }}" class="rounded-xl bg-slate-950 px-5 py-3 font-semibold text-white">Theo dõi đơn hàng</a>
+        </div>
+      </div>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

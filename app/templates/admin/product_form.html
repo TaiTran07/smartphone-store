@@ -1,0 +1,145 @@
+{% extends 'admin/base.html' %}
+{% block admin_content %}
+<h1 class="text-3xl font-black text-slate-900">{{ 'Sửa sản phẩm' if item else 'Thêm sản phẩm' }}</h1>
+
+<form method="post" enctype="multipart/form-data" class="mt-6 grid gap-6">
+  <div class="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft">
+    <div class="grid gap-5 md:grid-cols-2">
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Tên sản phẩm</label>
+        <input name="name" value="{{ item.name if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Hãng</label>
+        <select name="brand_id" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+          {% for brand in brands %}
+            <option value="{{ brand.id }}" {% if item and item.brand_id == brand.id %}selected{% endif %}>{{ brand.name }}</option>
+          {% endfor %}
+        </select>
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Ảnh chính URL</label>
+        <input name="main_image" value="{{ item.main_image if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500" placeholder="Dán URL nếu không tải file">
+      </div>
+
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Tải ảnh chính từ máy</label>
+        <input type="file" name="main_image_file" accept=".jpg,.jpeg,.png,.webp" class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 outline-none focus:border-brand-500">
+        <p class="mt-2 text-xs text-slate-500">Ưu tiên dùng file tải lên. Nếu không chọn file thì hệ thống sẽ dùng URL ở ô trên.</p>
+      </div>
+
+      {% if item and item.main_image %}
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Ảnh chính hiện tại</label>
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-4">
+          <img src="{{ item.main_image }}" alt="{{ item.name }}" class="h-48 rounded-xl object-cover shadow-card">
+        </div>
+      </div>
+      {% endif %}
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Giá gốc</label>
+        <input name="base_price" type="number" value="{{ item.base_price if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Giá khuyến mãi</label>
+        <input name="sale_price" type="number" value="{{ item.sale_price if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+      </div>
+
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Mô tả ngắn</label>
+        <input name="short_description" value="{{ item.short_description if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+      </div>
+
+      <div class="md:col-span-2">
+        <label class="mb-2 block text-sm font-semibold">Mô tả chi tiết</label>
+        <textarea name="description" class="h-40 w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">{{ item.description if item else '' }}</textarea>
+      </div>
+    </div>
+  </div>
+
+  <div class="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft">
+    <h2 class="text-2xl font-black text-slate-900">Thông số chính</h2>
+    <div class="mt-5 grid gap-5 md:grid-cols-3">
+      <div><label class="mb-2 block text-sm font-semibold">Màn hình</label><input name="screen" value="{{ item.screen if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Chip</label><input name="chip" value="{{ item.chip if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">RAM</label><input name="ram" value="{{ item.ram if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Bộ nhớ</label><input name="storage" value="{{ item.storage if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Camera trước</label><input name="front_camera" value="{{ item.front_camera if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Camera sau</label><input name="rear_camera" value="{{ item.rear_camera if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Pin</label><input name="battery" value="{{ item.battery if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Hệ điều hành</label><input name="os" value="{{ item.os if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+      <div><label class="mb-2 block text-sm font-semibold">Kết nối</label><input name="connectivity" value="{{ item.connectivity if item else '' }}" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500"></div>
+    </div>
+  </div>
+
+  <div class="rounded-[2rem] border border-slate-200 bg-white p-8 shadow-soft">
+    <div class="grid gap-5 md:grid-cols-2">
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Biến thể theo dòng</label>
+        <textarea name="variant_lines" class="h-44 w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">{% if item %}{% for v in item.variants %}{{ v.color }}|{{ v.storage }}|{{ v.price }}|{{ v.stock_qty }}
+{% endfor %}{% endif %}</textarea>
+        <p class="mt-2 text-xs text-slate-500">Mỗi dòng: Màu | Bộ nhớ | Giá | Tồn kho</p>
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Thông số kỹ thuật theo dòng</label>
+        <textarea name="spec_lines" class="h-44 w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">{% if item %}{% for s in item.specs %}{{ s.name }}: {{ s.value }}
+{% endfor %}{% endif %}</textarea>
+        <p class="mt-2 text-xs text-slate-500">Mỗi dòng: Tên: Giá trị</p>
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Ảnh phụ URL</label>
+        <textarea name="extra_images" class="h-40 w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">{% if item %}{% for img in item.images %}{{ img.image_url }}
+{% endfor %}{% endif %}</textarea>
+        <p class="mt-2 text-xs text-slate-500">Mỗi dòng một URL ảnh phụ. Có thể để trống nếu dùng upload file.</p>
+      </div>
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Tải nhiều ảnh phụ từ máy</label>
+        <input type="file" name="extra_image_files" accept=".jpg,.jpeg,.png,.webp" multiple class="w-full rounded-xl border border-slate-300 bg-white px-4 py-3 outline-none focus:border-brand-500">
+        <p class="mt-2 text-xs text-slate-500">Có thể chọn nhiều ảnh cùng lúc cho album sản phẩm.</p>
+      </div>
+
+      {% if item and item.images %}
+      <div class="md:col-span-2">
+        <label class="mb-3 block text-sm font-semibold">Ảnh phụ hiện tại</label>
+        <div class="grid grid-cols-2 gap-4 md:grid-cols-4">
+          {% for img in item.images %}
+            <div class="rounded-2xl border border-slate-200 bg-slate-50 p-3">
+              <img src="{{ img.image_url }}" alt="Ảnh phụ" class="h-32 w-full rounded-xl object-cover shadow-card">
+            </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+
+      <div>
+        <label class="mb-2 block text-sm font-semibold">Trạng thái hàng</label>
+        <select name="stock_status" class="w-full rounded-xl border border-slate-300 px-4 py-3 outline-none focus:border-brand-500">
+          {% for status in ['in_stock','low_stock','out_stock'] %}
+            <option value="{{ status }}" {% if item and item.stock_status == status %}selected{% endif %}>{{ status }}</option>
+          {% endfor %}
+        </select>
+
+        <div class="mt-5 grid gap-3 sm:grid-cols-2">
+          {% for field,label in [('is_featured','Nổi bật'),('is_flash_sale','Flash sale'),('is_best_seller','Bán chạy'),('is_new_launch','Mới ra mắt'),('supports_installment','Trả góp')] %}
+            <label class="flex items-center gap-2 rounded-xl border border-slate-200 bg-slate-50 px-4 py-3">
+              <input type="checkbox" name="{{ field }}" {% if (item and item|attr(field)) or (not item and field == 'supports_installment') %}checked{% endif %}>
+              <span>{{ label }}</span>
+            </label>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="w-fit rounded-xl bg-slate-900 px-6 py-4 font-semibold text-white transition hover:bg-slate-800">
+    Lưu sản phẩm
+  </button>
+</form>
+{% endblock %}
